@@ -1,0 +1,42 @@
+# For PCBs designed using KiCad: https://www.kicad.org/
+# Format documentation: https://kicad.org/help/file-formats/
+
+# Temporary, backup, and lock files
+*.000
+*.bak
+*.bck
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*-backups/
+*-cache*
+*-bak
+*-bak*
+*~
+~*
+*.lck
+_autosave-*
+\#auto_saved_files#
+*.tmp
+*-save.pro
+*-save.kicad_pcb
+*-save.kicad_sch
+fp-info-cache
+
+# Local project settings
+*.kicad_prl
+
+# Local git-based history (KiCad 9.0+)
+.history/
+
+# Netlist files (exported from Eeschema)
+*.net
+
+# Autorouter files (exported from Pcbnew)
+*.dsn
+*.ses
+
+# Exported BOM and report files
+*.xml
+*.erc
+*.drc
+*.rpt
