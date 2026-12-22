@@ -13053,7 +13053,7 @@
 				)
 			)
 		)
-		(property "Value" "4.7n"
+		(property "Value" "10n"
 			(at 274.32 189.23 90)
 			(effects
 				(font
@@ -13560,7 +13560,7 @@
 				)
 			)
 		)
-		(property "Value" "1M"
+		(property "Value" "2.2M"
 			(at 229.87 196.85 90)
 			(effects
 				(font
@@ -13819,15 +13819,15 @@
 		(dnp no)
 		(uuid "5465d5e4-4d27-4b8e-85e5-3c43f1ecaf42")
 		(property "Reference" "R67"
-			(at 353.06 190.5 90)
+			(at 353.06 187.96 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Value" "47K"
-			(at 353.06 187.96 90)
+		(property "Value" "22K"
+			(at 353.06 190.5 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15738,7 +15738,7 @@
 				)
 			)
 		)
-		(property "Value" "1M"
+		(property "Value" "2.2M"
 			(at 278.13 148.59 90)
 			(effects
 				(font
@@ -16155,15 +16155,15 @@
 		(dnp no)
 		(uuid "6d62c40d-1078-49d1-be94-fa63cd498a3e")
 		(property "Reference" "R53"
-			(at 353.06 146.05 90)
+			(at 353.06 143.51 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Value" "47K"
-			(at 353.06 143.51 90)
+		(property "Value" "22K"
+			(at 353.06 146.05 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21504,7 +21504,7 @@
 		(dnp no)
 		(uuid "b888dcff-14f1-4778-a009-2008e5473af0")
 		(property "Reference" "R66"
-			(at 281.94 190.5 90)
+			(at 281.94 187.96 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21512,7 +21512,7 @@
 			)
 		)
 		(property "Value" "4.7K"
-			(at 281.94 187.96 90)
+			(at 281.94 190.5 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21820,7 +21820,7 @@
 				)
 			)
 		)
-		(property "Value" "1M"
+		(property "Value" "2.2M"
 			(at 41.91 196.85 90)
 			(effects
 				(font
@@ -24017,7 +24017,7 @@
 				)
 			)
 		)
-		(property "Value" "1M"
+		(property "Value" "2.2M"
 			(at 191.77 148.59 90)
 			(effects
 				(font
@@ -25927,7 +25927,7 @@
 				)
 			)
 		)
-		(property "Value" "1M"
+		(property "Value" "2.2M"
 			(at 160.02 196.85 90)
 			(effects
 				(font
