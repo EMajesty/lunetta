@@ -4699,7 +4699,7 @@
 		)
 		(uuid "36c595a4-1423-4d61-a2e8-f9080a9375ba")
 	)
-	(text "LFO 2"
+	(text "LFO 3"
 		(exclude_from_sim no)
 		(at 243.84 82.55 0)
 		(effects
@@ -7109,6 +7109,28 @@
 			)
 		)
 	)
+	(global_label "X_BIP"
+		(shape input)
+		(at 81.28 167.64 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "1e6c7710-ffb8-4ea7-a005-346718ac3848")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 81.28 175.9471 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
 	(global_label "B_T"
 		(shape input)
 		(at 312.42 194.31 90)
@@ -7193,6 +7215,72 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "L2_T"
+		(shape input)
+		(at 157.48 99.06 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "2fb72de0-5738-4140-ab47-d4cf0a6b72b0")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 150.322 99.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "SUM"
+		(shape input)
+		(at 344.17 162.56 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "34f82c46-380d-41d0-9427-929f212b1c44")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 344.17 155.5834 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "L2_RAW"
+		(shape input)
+		(at 172.72 109.22 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "3a84f897-c2f7-4ce4-9547-e599e8215e6e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 172.72 119.2204 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 				(hide yes)
 			)
 		)
@@ -7373,6 +7461,72 @@
 			)
 		)
 	)
+	(global_label "L3_RAW"
+		(shape input)
+		(at 285.75 109.22 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "634f71ef-f3fa-44b8-8949-532bd8850569")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 285.75 119.2204 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "B_OUT"
+		(shape input)
+		(at 231.14 41.91 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "64d56c3e-896d-4cf4-b8ec-81acc7e6a016")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 231.14 50.7614 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "L3_OUT"
+		(shape input)
+		(at 312.42 106.68 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "67bb4bd9-cec4-4648-a5ab-0e95b307c39f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 312.42 116.499 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
 	(global_label "A_RAW"
 		(shape input)
 		(at 261.62 207.01 180)
@@ -7413,6 +7567,28 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "A_RAW"
+		(shape input)
+		(at 71.12 44.45 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "90440e0a-a5d3-45d4-9070-327f876536a4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 71.12 53.3014 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 				(hide yes)
 			)
 		)
@@ -7505,6 +7681,50 @@
 			)
 		)
 	)
+	(global_label "B_RAW"
+		(shape input)
+		(at 200.66 44.45 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a8af2477-2ecf-433b-8d4d-1572c77675d7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 200.66 53.4828 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "L2_OUT"
+		(shape input)
+		(at 199.39 106.68 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b47a58f0-2f12-4f1a-8714-f9f5750dd689")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 199.39 116.499 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
 	(global_label "L1_RAW"
 		(shape input)
 		(at 27.94 165.1 180)
@@ -7540,6 +7760,28 @@
 		(uuid "b74a917e-9ecd-4c93-8228-d9b483ce5d18")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 59.0634 201.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "L1_T"
+		(shape input)
+		(at 44.45 99.06 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "bb7f3835-a37f-479f-a67e-5dd55ed4cc43")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 37.292 99.06 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7593,6 +7835,28 @@
 			)
 		)
 	)
+	(global_label "A_T"
+		(shape input)
+		(at 49.53 29.21 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "c43b156d-972e-46a9-bb09-b61ec7d5fdf0")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 43.521 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
 	(global_label "VMID"
 		(shape input)
 		(at 214.63 25.4 90)
@@ -7615,6 +7879,50 @@
 			)
 		)
 	)
+	(global_label "L1_OUT"
+		(shape input)
+		(at 86.36 106.68 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "c8750d2a-380c-486c-bb07-550fa2f8ea64")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 86.36 116.499 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "L1_RAW"
+		(shape input)
+		(at 59.69 109.22 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "cf1ca3b9-209a-4a90-b974-46203a985636")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 59.69 119.2204 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
 	(global_label "L3_OUT"
 		(shape input)
 		(at 313.69 168.91 180)
@@ -7628,6 +7936,50 @@
 		(uuid "d4823d14-9ea8-4297-a8c5-7b1c1a3b0f96")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 303.871 168.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "L3_T"
+		(shape input)
+		(at 270.51 99.06 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d777bee0-b413-40d3-93c9-9744a9f905b0")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 263.352 99.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "B_T"
+		(shape input)
+		(at 179.07 29.21 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "dfbf8513-934d-4f52-ae3e-cbc4c4e8ac76")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 172.8796 29.21 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7699,6 +8051,28 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "A_OUT"
+		(shape input)
+		(at 101.6 41.91 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f85bc3cc-408c-4d59-8e12-5c8c76085725")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 101.6 50.58 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 				(hide yes)
 			)
 		)
@@ -7826,7 +8200,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "AudioJack2"
+		(property "Value" "VCO A"
 			(at 128.27 43.8149 0)
 			(effects
 				(font
@@ -8907,7 +9281,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "CV A"
+		(property "Value" "CV B"
 			(at 214.63 163.1949 0)
 			(effects
 				(font
@@ -10671,7 +11045,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "AudioJack2"
+		(property "Value" "L1 OUT"
 			(at 110.49 108.5849 0)
 			(effects
 				(font
@@ -16840,7 +17214,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "AudioJack2"
+		(property "Value" "XOR OUT"
 			(at 105.41 169.5449 0)
 			(effects
 				(font
@@ -23065,7 +23439,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "AudioJack2"
+		(property "Value" "VCO B"
 			(at 257.81 43.8149 0)
 			(effects
 				(font
@@ -23998,7 +24372,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "AudioJack2"
+		(property "Value" "L3 OUT"
 			(at 336.55 108.5849 0)
 			(effects
 				(font
@@ -24562,7 +24936,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "AudioJack2"
+		(property "Value" "L2 OUT"
 			(at 223.52 108.5849 0)
 			(effects
 				(font
