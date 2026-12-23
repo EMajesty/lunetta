@@ -448,7 +448,7 @@
 			(drill oval 1.8 2.1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(uuid "c0649469-c6df-4f86-81f7-a53d753064cc")
+			(uuid "055b5fb1-8d4d-4d0c-9fe5-35a709f6b982")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/rk09k - rk09k.step"
@@ -695,7 +695,7 @@
 			(drill oval 1.8 2.1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(uuid "8391a08f-fa00-4313-b284-74b3ec23dd93")
+			(uuid "b1e3ad3a-589e-4cff-bc01-0381f40183d2")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/rk09k - rk09k.step"
@@ -1713,7 +1713,7 @@
 			(drill oval 1.8 2.1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(uuid "5dbf66c0-6a1f-4a6c-aa53-697641068826")
+			(uuid "331fc094-5138-4eab-b4fb-af1f2bc27c27")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/rk09k - rk09k.step"
@@ -1960,7 +1960,7 @@
 			(drill oval 1.8 2.1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(uuid "2066bd3d-1989-4c6b-8af6-54e53321daee")
+			(uuid "915f5b57-a413-4bab-bfdf-50cd3becdc8c")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/rk09k - rk09k.step"
@@ -2207,7 +2207,7 @@
 			(drill oval 1.8 2.1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(uuid "87d93f85-3ba2-44fa-8900-ecd1cf328dbc")
+			(uuid "a1113f73-6e93-4fcf-9f57-1df88b64017f")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/rk09k - rk09k.step"
@@ -2588,7 +2588,7 @@
 			(drill oval 1.8 2.1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(uuid "5f832ccb-272d-4646-a9f9-a356c10a4ee2")
+			(uuid "19dbc975-f556-4f83-87e9-d120d6beda22")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/rk09k - rk09k.step"
@@ -3225,7 +3225,7 @@
 			(drill oval 1.8 2.1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(uuid "c218b911-4d23-4ce0-9a84-086bbc6e034e")
+			(uuid "ed3d9a25-5157-425e-bbb3-07068d52967d")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/rk09k - rk09k.step"
@@ -3862,7 +3862,7 @@
 			(drill oval 1.8 2.1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(uuid "d61b5034-fbba-41c9-b530-b9dc857f24a5")
+			(uuid "e9fa00db-f1e5-4eb6-ab4f-7f980a718554")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/rk09k - rk09k.step"
@@ -4243,7 +4243,7 @@
 			(drill oval 1.8 2.1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(uuid "f267a2c5-f931-4cbc-9abf-c192754f4e3a")
+			(uuid "75fb9c3e-635f-45d6-b553-66ac8fc03b61")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/rk09k - rk09k.step"
@@ -4490,7 +4490,7 @@
 			(drill oval 1.8 2.1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(uuid "fa3a29a4-9b8e-4a34-b429-6fe757259725")
+			(uuid "87b57c48-f709-42ab-9234-8da37eaef4d3")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/rk09k - rk09k.step"
@@ -5520,7 +5520,7 @@
 			(drill oval 1.8 2.1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(uuid "cd59a0e8-f67b-47a9-b180-658ad20b929f")
+			(uuid "5e86a820-ea69-4549-ac0d-c7063e38eeb7")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/rk09k - rk09k.step"
@@ -6291,7 +6291,7 @@
 			(drill oval 1.8 2.1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(uuid "95497210-f3e2-483c-8c56-4b1372a8391f")
+			(uuid "3d7d1fab-1692-4a74-8251-58a8d1a111f3")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/rk09k - rk09k.step"
@@ -6672,7 +6672,7 @@
 			(drill oval 1.8 2.1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(uuid "7f10b53c-ef45-4bd1-b1f8-3d0bb3304ad0")
+			(uuid "6ac56aa6-801e-4c5e-8709-454301550bc7")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/rk09k - rk09k.step"
@@ -7309,7 +7309,7 @@
 			(drill oval 1.8 2.1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(uuid "e2822b81-65d8-401b-b848-cecd9cfe5f9d")
+			(uuid "5f00e37b-47f4-4fe0-a180-3ee74fdab8f1")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/rk09k - rk09k.step"
@@ -14110,7 +14110,7 @@
 		(uuid "6140dcc2-7c01-4a46-8493-173393242e6e")
 		(at 76.2 60.325)
 		(property "Reference" "D2"
-			(at 0 1.905 180)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "8006716e-6834-4708-bfc4-ddc76e84c16f")
@@ -14402,7 +14402,7 @@
 		(descr "C, Rect series, Radial, pin pitch=5.00mm, length*width=7.2*5.0mm^2, Capacitor, R82, https://content.kemet.com/datasheets/KEM_F3101_R82.pdf")
 		(tags "C Rect series Radial pin pitch 5.00mm length 7.2mm width 5.0mm Capacitor R82")
 		(property "Reference" "C5"
-			(at 2.5 3.75 180)
+			(at 2.5 0 180)
 			(layer "B.SilkS")
 			(uuid "6041c143-1e6a-4094-bb07-d43127a575f5")
 			(effects
@@ -26378,7 +26378,7 @@
 		(descr "TO-92 leads in-line, wide, drill 0.75mm (see NXP sot054_po.pdf)")
 		(tags "to-92 sc-43 sc-43a sot54 PA33 transistor")
 		(property "Reference" "Q2"
-			(at 2.54 3.56 270)
+			(at 2.54 1.375 270)
 			(layer "B.SilkS")
 			(uuid "328d7264-5517-48d8-8f9c-69b8fdfe2898")
 			(effects
@@ -30854,7 +30854,7 @@
 		(descr "TO-92 leads in-line, wide, drill 0.75mm (see NXP sot054_po.pdf)")
 		(tags "to-92 sc-43 sc-43a sot54 PA33 transistor")
 		(property "Reference" "Q1"
-			(at 2.54 3.56 0)
+			(at 2.54 1.905 0)
 			(layer "B.SilkS")
 			(uuid "4cecadd5-48ee-4cf8-aa4f-15b94dce5f91")
 			(effects
