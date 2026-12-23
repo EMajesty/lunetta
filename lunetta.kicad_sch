@@ -3201,7 +3201,10 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Diode:BAT54W"
+		(symbol "Diode:BAT42"
+			(pin_numbers
+				(hide yes)
+			)
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -3217,7 +3220,7 @@
 					)
 				)
 			)
-			(property "Value" "BAT54W"
+			(property "Value" "BAT42"
 				(at 0 -2.54 0)
 				(effects
 					(font
@@ -3225,7 +3228,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Package_TO_SOT_SMD:SOT-323_SC-70"
+			(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 				(at 0 -4.445 0)
 				(effects
 					(font
@@ -3234,7 +3237,7 @@
 					(hide yes)
 				)
 			)
-			(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/BAT54W_SER.pdf"
+			(property "Datasheet" "http://www.vishay.com/docs/85660/bat42.pdf"
 				(at 0 0 0)
 				(effects
 					(font
@@ -3243,7 +3246,7 @@
 					(hide yes)
 				)
 			)
-			(property "Description" "Schottky barrier diode, SOT-323"
+			(property "Description" "30V 0.2A Small Signal Schottky Diode, DO-35"
 				(at 0 0 0)
 				(effects
 					(font
@@ -3252,7 +3255,7 @@
 					(hide yes)
 				)
 			)
-			(property "ki_keywords" "schottky diode"
+			(property "ki_keywords" "diode Schottky"
 				(at 0 0 0)
 				(effects
 					(font
@@ -3261,7 +3264,7 @@
 					(hide yes)
 				)
 			)
-			(property "ki_fp_filters" "SOT?323*"
+			(property "ki_fp_filters" "D*DO?35*"
 				(at 0 0 0)
 				(effects
 					(font
@@ -3270,7 +3273,7 @@
 					(hide yes)
 				)
 			)
-			(symbol "BAT54W_0_1"
+			(symbol "BAT42_0_1"
 				(polyline
 					(pts
 						(xy -1.905 0.635) (xy -1.905 1.27) (xy -1.27 1.27) (xy -1.27 -1.27) (xy -0.635 -1.27) (xy -0.635 -0.635)
@@ -3308,7 +3311,7 @@
 					)
 				)
 			)
-			(symbol "BAT54W_1_1"
+			(symbol "BAT42_1_1"
 				(pin passive line
 					(at -3.81 0 0)
 					(length 2.54)
@@ -3319,26 +3322,7 @@
 							)
 						)
 					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin no_connect line
-					(at 0 0 90)
-					(length 2.54)
-					(hide yes)
-					(name "NC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
+					(number "1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3356,7 +3340,7 @@
 							)
 						)
 					)
-					(number "1"
+					(number "2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4926,12 +4910,6 @@
 		(uuid "1fc45077-b1cf-4aa6-a357-f3dfee218d2e")
 	)
 	(junction
-		(at 142.24 43.18)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "20ccefe8-ec80-42f7-a395-8ab8707a3970")
-	)
-	(junction
 		(at 207.01 31.75)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5172,12 +5150,6 @@
 		(uuid "98146156-b18b-40c1-8902-6f2e84fb6ee9")
 	)
 	(junction
-		(at 19.05 43.18)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9aa0fa13-0974-4e0a-b65d-998d49612f51")
-	)
-	(junction
 		(at 135.89 97.79)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5212,6 +5184,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "af24c2e0-f380-4f88-b938-ce58966ddd64")
+	)
+	(junction
+		(at 19.05 43.18)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bb0bec0b-1b08-4001-a4d3-f8a232ca2d70")
 	)
 	(junction
 		(at 240.03 99.06)
@@ -5326,6 +5304,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f45b4280-0890-4eb5-ac44-688f2522f9f3")
+	)
+	(junction
+		(at 142.24 43.18)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f9b9285e-e6f4-48dc-a377-c2edf36ce56a")
 	)
 	(junction
 		(at 238.76 259.08)
@@ -8223,7 +8207,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-14_W7.62mm_Socket_LongPads"
+		(property "Footprint" "Package_DIP:DIP-14_W7.62mm"
 			(at 181.61 43.18 0)
 			(effects
 				(font
@@ -8329,7 +8313,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles"
+		(property "Footprint" "majestic:3.5mm jack pcb"
 			(at 121.92 40.64 0)
 			(effects
 				(font
@@ -8399,7 +8383,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+		(property "Footprint" "Capacitor_THT:C_Rect_L7.0mm_W2.5mm_P5.00mm"
 			(at 167.3352 50.8 0)
 			(effects
 				(font
@@ -8469,7 +8453,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles"
+		(property "Footprint" "majestic:3.5mm jack pcb"
 			(at 344.17 149.86 0)
 			(effects
 				(font
@@ -8537,7 +8521,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-14_W7.62mm_Socket_LongPads"
+		(property "Footprint" "Package_DIP:DIP-14_W7.62mm"
 			(at 35.56 144.78 0)
 			(effects
 				(font
@@ -8634,7 +8618,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SW_SPST"
+		(property "Value" "RANGE A"
 			(at 45.72 57.1499 90)
 			(effects
 				(font
@@ -8710,7 +8694,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "majestic:Resistor 6.3x2.5"
 			(at 236.728 153.67 90)
 			(effects
 				(font
@@ -8977,7 +8961,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "majestic:Resistor 6.3x2.5"
 			(at 85.852 252.73 90)
 			(effects
 				(font
@@ -9047,7 +9031,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+		(property "Footprint" "majestic:DO-35"
 			(at 367.03 198.12 0)
 			(effects
 				(font
@@ -9132,7 +9116,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "majestic:Resistor 6.3x2.5"
 			(at 240.03 150.368 90)
 			(effects
 				(font
@@ -9202,7 +9186,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm"
 			(at 32.7152 105.41 0)
 			(effects
 				(font
@@ -9272,7 +9256,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "majestic:Resistor 6.3x2.5"
 			(at 65.532 109.22 90)
 			(effects
 				(font
@@ -9340,7 +9324,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal"
+		(property "Footprint" "majestic:DO-41"
 			(at 57.15 262.255 0)
 			(effects
 				(font
@@ -9383,6 +9367,76 @@
 		)
 	)
 	(symbol
+		(lib_id "Diode:BAT42")
+		(at 19.05 46.99 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "17d36fa6-4a26-4809-af72-80a15a481a32")
+		(property "Reference" "D3"
+			(at 22.86 45.4024 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BAT42"
+			(at 22.86 47.9424 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "majestic:DO-35"
+			(at 14.605 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://www.vishay.com/docs/85660/bat42.pdf"
+			(at 19.05 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "30V 0.2A Small Signal Schottky Diode, DO-35"
+			(at 19.05 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "f651a79e-e150-4d38-ad74-a75421714b44")
+		)
+		(pin "1"
+			(uuid "87f42979-3fa9-4f45-846a-15a4d84c77bd")
+		)
+		(instances
+			(project "lunetta"
+				(path "/7503a4aa-ef9b-49cb-a797-cf6b6094c20a"
+					(reference "D3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector_Audio:AudioJack2")
 		(at 218.44 148.59 0)
 		(mirror x)
@@ -9410,7 +9464,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles"
+		(property "Footprint" "majestic:3.5mm jack pcb"
 			(at 218.44 148.59 0)
 			(effects
 				(font
@@ -9478,7 +9532,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "majestic:Resistor 6.3x2.5"
 			(at 62.23 145.542 90)
 			(effects
 				(font
@@ -9545,7 +9599,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "majestic:Resistor 6.3x2.5"
 			(at 85.598 27.94 90)
 			(effects
 				(font
@@ -9615,7 +9669,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+		(property "Footprint" "Capacitor_THT:C_Rect_L7.2mm_W5.0mm_P5.00mm"
 			(at 228.2952 106.68 0)
 			(effects
 				(font
@@ -9751,7 +9805,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
+		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline_Wide"
 			(at 313.69 196.215 0)
 			(effects
 				(font
@@ -9911,7 +9965,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+		(property "Footprint" "Capacitor_THT:C_Rect_L7.0mm_W2.5mm_P5.00mm"
 			(at 32.7152 50.8 0)
 			(effects
 				(font
@@ -9981,7 +10035,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles"
+		(property "Footprint" "majestic:3.5mm jack pcb"
 			(at 387.35 110.49 0)
 			(effects
 				(font
@@ -10115,7 +10169,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-14_W7.62mm_Socket_LongPads"
+		(property "Footprint" "Package_DIP:DIP-14_W7.62mm"
 			(at 50.8 147.32 0)
 			(effects
 				(font
@@ -10143,46 +10197,46 @@
 			)
 		)
 		(pin "2"
-			(uuid "d20bf604-e59e-4067-bc34-db3ae43e448f")
+			(uuid "d20bf604-e59e-4067-bc34-db3ae43e4490")
 		)
 		(pin "7"
-			(uuid "159f0d24-9ce7-4d6e-83b7-bff2aa15345b")
+			(uuid "159f0d24-9ce7-4d6e-83b7-bff2aa15345c")
 		)
 		(pin "11"
-			(uuid "788ebd43-578e-425f-9137-ab36e034ab7e")
+			(uuid "788ebd43-578e-425f-9137-ab36e034ab7f")
 		)
 		(pin "5"
-			(uuid "5f247c15-a07a-4e70-886d-bb578620f30b")
+			(uuid "5f247c15-a07a-4e70-886d-bb578620f30c")
 		)
 		(pin "3"
-			(uuid "45fef432-8bee-4640-961a-1eec4ab5cc89")
+			(uuid "45fef432-8bee-4640-961a-1eec4ab5cc8a")
 		)
 		(pin "6"
-			(uuid "3eb23e55-e711-4418-82e1-d473584e860d")
+			(uuid "3eb23e55-e711-4418-82e1-d473584e860e")
 		)
 		(pin "13"
-			(uuid "59055965-e30c-407b-b956-cfdbfb4d0026")
+			(uuid "59055965-e30c-407b-b956-cfdbfb4d0027")
 		)
 		(pin "1"
-			(uuid "e159d73a-dca0-4526-b0e8-8535e836f783")
+			(uuid "e159d73a-dca0-4526-b0e8-8535e836f784")
 		)
 		(pin "10"
-			(uuid "0e87bf0b-9f5a-4deb-96d1-d4888e9102c0")
+			(uuid "0e87bf0b-9f5a-4deb-96d1-d4888e9102c1")
 		)
 		(pin "14"
-			(uuid "b3f9220e-1fab-467f-9044-040aead8681b")
+			(uuid "b3f9220e-1fab-467f-9044-040aead8681c")
 		)
 		(pin "9"
-			(uuid "84c898c5-c162-494a-820b-b4e94317b380")
+			(uuid "84c898c5-c162-494a-820b-b4e94317b381")
 		)
 		(pin "12"
-			(uuid "2ad422dd-87a8-4f99-877f-c377a84e8745")
+			(uuid "2ad422dd-87a8-4f99-877f-c377a84e8746")
 		)
 		(pin "4"
-			(uuid "a9c01752-d03e-41a8-b066-9d56281ba5e1")
+			(uuid "a9c01752-d03e-41a8-b066-9d56281ba5e2")
 		)
 		(pin "8"
-			(uuid "06f6ceeb-e7ba-4d08-8e69-87a3b041c80f")
+			(uuid "06f6ceeb-e7ba-4d08-8e69-87a3b041c810")
 		)
 		(instances
 			(project ""
@@ -10218,7 +10272,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "majestic:Resistor 6.3x2.5"
 			(at 165.1 145.288 90)
 			(effects
 				(font
@@ -10285,7 +10339,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "majestic:Resistor 6.3x2.5"
 			(at 74.93 89.408 90)
 			(effects
 				(font
@@ -10551,7 +10605,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-14_W7.62mm_Socket_LongPads"
+		(property "Footprint" "Package_DIP:DIP-14_W7.62mm"
 			(at 177.8 97.79 0)
 			(effects
 				(font
@@ -10722,7 +10776,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "majestic:Resistor 6.3x2.5"
 			(at 260.35 90.678 90)
 			(effects
 				(font
@@ -10860,7 +10914,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+		(property "Footprint" "Capacitor_THT:C_Rect_L7.0mm_W2.5mm_P5.00mm"
 			(at 200.3552 251.46 0)
 			(effects
 				(font
@@ -10930,7 +10984,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:CP_Elec_6.3x4.5"
+		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm"
 			(at 67.6148 257.81 0)
 			(effects
 				(font
@@ -10983,24 +11037,24 @@
 		(dnp no)
 		(uuid "3547bb26-89de-48ad-9944-a1d10b5f7c1e")
 		(property "Reference" "RV12"
-			(at 81.28 191.7701 0)
+			(at 75.184 189.484 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Value" "B100K"
-			(at 81.28 189.2301 0)
+			(at 75.184 192.024 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
-		(property "Footprint" "Potentiometer_THT:Potentiometer_Alps_RK09K_Single_Vertical"
+		(property "Footprint" "majestic:RK09K"
 			(at 83.82 190.5 0)
 			(effects
 				(font
@@ -11018,13 +11072,12 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Potentiometer"
-			(at 83.82 190.5 0)
+		(property "Description" "MOD A"
+			(at 77.978 194.31 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -11073,7 +11126,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+		(property "Footprint" "Capacitor_THT:C_Rect_L7.0mm_W2.5mm_P5.00mm"
 			(at 251.1552 251.46 0)
 			(effects
 				(font
@@ -11209,7 +11262,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles"
+		(property "Footprint" "majestic:3.5mm jack pcb"
 			(at 101.6 95.25 0)
 			(effects
 				(font
@@ -11277,7 +11330,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "majestic:Resistor 6.3x2.5"
 			(at 344.17 106.172 90)
 			(effects
 				(font
@@ -11345,7 +11398,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "majestic:Resistor 6.3x2.5"
 			(at 344.17 96.012 90)
 			(effects
 				(font
@@ -11412,7 +11465,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "majestic:Resistor 6.3x2.5"
 			(at 380.492 185.42 90)
 			(effects
 				(font
@@ -11482,7 +11535,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+		(property "Footprint" "Capacitor_THT:C_Rect_L13.0mm_W4.0mm_P10.00mm_FKS3_FKP3_MKS4"
 			(at 218.1352 198.12 0)
 			(effects
 				(font
@@ -11550,7 +11603,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "majestic:Resistor 6.3x2.5"
 			(at 85.852 245.11 90)
 			(effects
 				(font
@@ -11684,7 +11737,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Potentiometer_THT:Potentiometer_Alps_RK09K_Single_Vertical"
+		(property "Footprint" "majestic:RK09K"
 			(at 52.07 27.94 0)
 			(effects
 				(font
@@ -11702,13 +11755,12 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Potentiometer"
-			(at 52.07 27.94 0)
+		(property "Description" "FREQ A"
+			(at 52.07 19.304 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -11748,7 +11800,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SW_SPST"
+		(property "Value" "RANGE 1"
 			(at 34.29 111.7599 90)
 			(effects
 				(font
@@ -11824,7 +11876,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "majestic:Resistor 6.3x2.5"
 			(at 150.368 153.67 90)
 			(effects
 				(font
@@ -11877,24 +11929,24 @@
 		(dnp no)
 		(uuid "3fafc162-40a6-4341-a205-3e927669f21e")
 		(property "Reference" "RV4"
-			(at 313.69 44.4501 0)
+			(at 306.578 44.196 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Value" "A100K"
-			(at 313.69 41.9101 0)
+			(at 306.578 46.736 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
-		(property "Footprint" "Potentiometer_THT:Potentiometer_Alps_RK09K_Single_Vertical"
+		(property "Footprint" "majestic:RK09K"
 			(at 316.23 43.18 0)
 			(effects
 				(font
@@ -11912,13 +11964,12 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Potentiometer"
-			(at 316.23 43.18 0)
+		(property "Description" "MASTER"
+			(at 310.388 41.91 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -11965,7 +12016,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "majestic:Resistor 6.3x2.5"
 			(at 232.41 42.418 90)
 			(effects
 				(font
@@ -12099,7 +12150,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-14_W7.62mm_Socket_LongPads"
+		(property "Footprint" "Package_DIP:DIP-14_W7.62mm"
 			(at 73.66 97.79 0)
 			(effects
 				(font
@@ -12127,46 +12178,46 @@
 			)
 		)
 		(pin "6"
-			(uuid "f9daa410-ef6b-4d76-a037-ea9c7d62c65d")
+			(uuid "f9daa410-ef6b-4d76-a037-ea9c7d62c65e")
 		)
 		(pin "7"
-			(uuid "f08fb1b3-ab83-449c-8b61-1b5d4f9d92ee")
+			(uuid "f08fb1b3-ab83-449c-8b61-1b5d4f9d92ef")
 		)
 		(pin "11"
-			(uuid "285aec91-8a76-44fc-af14-34bbbd1289d3")
+			(uuid "285aec91-8a76-44fc-af14-34bbbd1289d4")
 		)
 		(pin "10"
-			(uuid "2acc9b5f-928e-494e-98d0-5f7751f1131b")
+			(uuid "2acc9b5f-928e-494e-98d0-5f7751f1131c")
 		)
 		(pin "3"
-			(uuid "c0742f37-e1ca-4fac-8a24-4b4fcb6dcd56")
+			(uuid "c0742f37-e1ca-4fac-8a24-4b4fcb6dcd57")
 		)
 		(pin "5"
-			(uuid "99758699-d882-4d48-ae18-7f591dc04c2f")
+			(uuid "99758699-d882-4d48-ae18-7f591dc04c30")
 		)
 		(pin "14"
-			(uuid "c2e3abfa-679e-4fa5-99db-1a09b29d8313")
+			(uuid "c2e3abfa-679e-4fa5-99db-1a09b29d8314")
 		)
 		(pin "13"
-			(uuid "cf065dc8-e652-47e1-87e1-960dc7df8ea7")
+			(uuid "cf065dc8-e652-47e1-87e1-960dc7df8ea8")
 		)
 		(pin "8"
-			(uuid "156fcd8c-8a57-4286-a652-a26bb38c4714")
+			(uuid "156fcd8c-8a57-4286-a652-a26bb38c4715")
 		)
 		(pin "4"
-			(uuid "4aedd39f-cae8-46c4-8d22-777191f6112e")
+			(uuid "4aedd39f-cae8-46c4-8d22-777191f6112f")
 		)
 		(pin "9"
-			(uuid "dfd50b6c-1d60-4dda-bf07-e3594774d1f4")
+			(uuid "dfd50b6c-1d60-4dda-bf07-e3594774d1f5")
 		)
 		(pin "1"
-			(uuid "79d2b49b-6fec-48ff-b45c-c131f96baef7")
+			(uuid "79d2b49b-6fec-48ff-b45c-c131f96baef8")
 		)
 		(pin "2"
-			(uuid "a36887ef-4f0d-4a33-ad13-d9cbeacf038b")
+			(uuid "a36887ef-4f0d-4a33-ad13-d9cbeacf038c")
 		)
 		(pin "12"
-			(uuid "c94da62e-6907-42cc-ac95-6c108c7cdfbb")
+			(uuid "c94da62e-6907-42cc-ac95-6c108c7cdfbc")
 		)
 		(instances
 			(project ""
@@ -12334,7 +12385,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "majestic:Resistor 6.3x2.5"
 			(at 355.092 198.12 90)
 			(effects
 				(font
@@ -12371,79 +12422,6 @@
 			(project "lunetta"
 				(path "/7503a4aa-ef9b-49cb-a797-cf6b6094c20a"
 					(reference "R70")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Diode:BAT54W")
-		(at 19.05 39.37 270)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "43edefe0-7bea-469c-bb49-55630f641e08")
-		(property "Reference" "D1"
-			(at 21.59 37.7824 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "BAT54W"
-			(at 21.59 40.3224 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-323_SC-70"
-			(at 14.605 39.37 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/BAT54W_SER.pdf"
-			(at 19.05 39.37 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Schottky barrier diode, SOT-323"
-			(at 19.05 39.37 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "e4d2bebf-1ad4-413e-9f2a-fa8664022081")
-		)
-		(pin "1"
-			(uuid "73644be1-4fdc-46a4-bc52-f9f492847aab")
-		)
-		(pin "3"
-			(uuid "70f44d34-6ce3-42a1-88ed-8d85125a39b8")
-		)
-		(instances
-			(project "lunetta"
-				(path "/7503a4aa-ef9b-49cb-a797-cf6b6094c20a"
-					(reference "D1")
 					(unit 1)
 				)
 			)
@@ -12533,7 +12511,7 @@
 				)
 			)
 		)
-		(property "Value" "SW_SPST"
+		(property "Value" "FM A-B"
 			(at 151.13 186.69 0)
 			(effects
 				(font
@@ -12678,7 +12656,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+		(property "Footprint" "Capacitor_THT:C_Rect_L7.2mm_W5.0mm_P5.00mm"
 			(at 20.0152 105.41 0)
 			(effects
 				(font
@@ -12746,7 +12724,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "majestic:Resistor 6.3x2.5"
 			(at 189.23 29.718 90)
 			(effects
 				(font
@@ -12814,7 +12792,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-14_W7.62mm_Socket_LongPads"
+		(property "Footprint" "Package_DIP:DIP-14_W7.62mm"
 			(at 337.82 232.41 0)
 			(effects
 				(font
@@ -12842,46 +12820,46 @@
 			)
 		)
 		(pin "13"
-			(uuid "e188e674-affc-46dd-9c87-b7180b779340")
+			(uuid "e188e674-affc-46dd-9c87-b7180b779341")
 		)
 		(pin "7"
-			(uuid "96598659-8bdc-402a-882e-6b0136d438ce")
+			(uuid "96598659-8bdc-402a-882e-6b0136d438cf")
 		)
 		(pin "14"
-			(uuid "3120ad51-2204-4f8f-8402-cadc0062f5b0")
+			(uuid "3120ad51-2204-4f8f-8402-cadc0062f5b1")
 		)
 		(pin "11"
-			(uuid "113f2f24-388a-44f8-8f13-fa1d20cc835d")
+			(uuid "113f2f24-388a-44f8-8f13-fa1d20cc835e")
 		)
 		(pin "9"
-			(uuid "db3dff87-76eb-4965-9e43-1e36fb8dbb1d")
+			(uuid "db3dff87-76eb-4965-9e43-1e36fb8dbb1e")
 		)
 		(pin "8"
-			(uuid "e57cf93f-9da4-4450-a95a-aba00df064eb")
+			(uuid "e57cf93f-9da4-4450-a95a-aba00df064ec")
 		)
 		(pin "6"
-			(uuid "532c5c06-ff50-4cef-935e-ddb6c1b0583f")
+			(uuid "532c5c06-ff50-4cef-935e-ddb6c1b05840")
 		)
 		(pin "5"
-			(uuid "b85e507c-f215-4188-b0ff-1f650636926b")
+			(uuid "b85e507c-f215-4188-b0ff-1f650636926c")
 		)
 		(pin "4"
-			(uuid "0e8573ee-6ae9-457d-b350-5b49bd8b1636")
+			(uuid "0e8573ee-6ae9-457d-b350-5b49bd8b1637")
 		)
 		(pin "3"
-			(uuid "0246643c-8504-4d71-9be2-5550eee50b7c")
+			(uuid "0246643c-8504-4d71-9be2-5550eee50b7d")
 		)
 		(pin "2"
-			(uuid "e47bba14-7292-4051-8fb3-c54e12cdc94b")
+			(uuid "e47bba14-7292-4051-8fb3-c54e12cdc94c")
 		)
 		(pin "1"
-			(uuid "9a7c0d9d-74d7-4288-aa9c-bcfaa301108d")
+			(uuid "9a7c0d9d-74d7-4288-aa9c-bcfaa301108e")
 		)
 		(pin "12"
-			(uuid "67dee041-44e7-4c02-b248-7a882c3cad8b")
+			(uuid "67dee041-44e7-4c02-b248-7a882c3cad8c")
 		)
 		(pin "10"
-			(uuid "4b3a579c-55bc-4e26-86f9-67af5641973c")
+			(uuid "4b3a579c-55bc-4e26-86f9-67af5641973d")
 		)
 		(instances
 			(project ""
@@ -12903,24 +12881,24 @@
 		(dnp no)
 		(uuid "48cd7edc-1da0-4004-8a58-75f186ac59a5")
 		(property "Reference" "RV10"
-			(at 267.97 143.5101 0)
+			(at 262.128 141.986 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Value" "B100K"
-			(at 267.97 140.9701 0)
+			(at 262.128 144.526 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
-		(property "Footprint" "Potentiometer_THT:Potentiometer_Alps_RK09K_Single_Vertical"
+		(property "Footprint" "majestic:RK09K"
 			(at 270.51 142.24 0)
 			(effects
 				(font
@@ -12938,13 +12916,12 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Potentiometer"
-			(at 270.51 142.24 0)
+		(property "Description" "CV B"
+			(at 264.668 139.446 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -12984,7 +12961,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SW_SPST"
+		(property "Value" "RANGE 2"
 			(at 138.43 111.7599 90)
 			(effects
 				(font
@@ -13061,7 +13038,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+		(property "Footprint" "Capacitor_THT:C_Rect_L7.0mm_W2.5mm_P5.00mm"
 			(at 278.13 193.3448 0)
 			(effects
 				(font
@@ -13114,24 +13091,24 @@
 		(dnp no)
 		(uuid "4b111efa-794f-4a06-b149-6c19e50f5d7f")
 		(property "Reference" "RV14"
-			(at 199.39 191.7701 0)
+			(at 193.548 189.484 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Value" "B100K"
-			(at 199.39 189.2301 0)
+			(at 193.548 192.024 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
-		(property "Footprint" "Potentiometer_THT:Potentiometer_Alps_RK09K_Single_Vertical"
+		(property "Footprint" "majestic:RK09K"
 			(at 201.93 190.5 0)
 			(effects
 				(font
@@ -13149,13 +13126,12 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Potentiometer"
-			(at 201.93 190.5 0)
+		(property "Description" "MOD B"
+			(at 196.342 194.31 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -13270,7 +13246,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+		(property "Footprint" "Capacitor_THT:C_Rect_L7.0mm_W2.5mm_P5.00mm"
 			(at 155.9052 50.8 0)
 			(effects
 				(font
@@ -13340,7 +13316,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "majestic:Resistor 6.3x2.5"
 			(at 64.262 158.75 90)
 			(effects
 				(font
@@ -13407,7 +13383,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "majestic:Resistor 6.3x2.5"
 			(at 208.788 27.94 90)
 			(effects
 				(font
@@ -13477,7 +13453,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
+		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline_Wide"
 			(at 384.81 196.215 0)
 			(effects
 				(font
@@ -13568,7 +13544,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "majestic:Resistor 6.3x2.5"
 			(at 229.87 188.722 90)
 			(effects
 				(font
@@ -13834,7 +13810,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "majestic:Resistor 6.3x2.5"
 			(at 353.06 196.088 90)
 			(effects
 				(font
@@ -13902,7 +13878,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "majestic:Resistor 6.3x2.5"
 			(at 229.87 150.368 90)
 			(effects
 				(font
@@ -13970,7 +13946,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-14_W7.62mm_Socket_LongPads"
+		(property "Footprint" "Package_DIP:DIP-14_W7.62mm"
 			(at 214.63 43.18 0)
 			(effects
 				(font
@@ -13998,46 +13974,46 @@
 			)
 		)
 		(pin "6"
-			(uuid "f9daa410-ef6b-4d76-a037-ea9c7d62c65d")
+			(uuid "f9daa410-ef6b-4d76-a037-ea9c7d62c65f")
 		)
 		(pin "7"
-			(uuid "f08fb1b3-ab83-449c-8b61-1b5d4f9d92ee")
+			(uuid "f08fb1b3-ab83-449c-8b61-1b5d4f9d92f0")
 		)
 		(pin "11"
-			(uuid "285aec91-8a76-44fc-af14-34bbbd1289d3")
+			(uuid "285aec91-8a76-44fc-af14-34bbbd1289d5")
 		)
 		(pin "10"
-			(uuid "2acc9b5f-928e-494e-98d0-5f7751f1131b")
+			(uuid "2acc9b5f-928e-494e-98d0-5f7751f1131d")
 		)
 		(pin "3"
-			(uuid "c0742f37-e1ca-4fac-8a24-4b4fcb6dcd56")
+			(uuid "c0742f37-e1ca-4fac-8a24-4b4fcb6dcd58")
 		)
 		(pin "5"
-			(uuid "99758699-d882-4d48-ae18-7f591dc04c2f")
+			(uuid "99758699-d882-4d48-ae18-7f591dc04c31")
 		)
 		(pin "14"
-			(uuid "c2e3abfa-679e-4fa5-99db-1a09b29d8313")
+			(uuid "c2e3abfa-679e-4fa5-99db-1a09b29d8315")
 		)
 		(pin "13"
-			(uuid "cf065dc8-e652-47e1-87e1-960dc7df8ea7")
+			(uuid "cf065dc8-e652-47e1-87e1-960dc7df8ea9")
 		)
 		(pin "8"
-			(uuid "156fcd8c-8a57-4286-a652-a26bb38c4714")
+			(uuid "156fcd8c-8a57-4286-a652-a26bb38c4716")
 		)
 		(pin "4"
-			(uuid "4aedd39f-cae8-46c4-8d22-777191f6112e")
+			(uuid "4aedd39f-cae8-46c4-8d22-777191f61130")
 		)
 		(pin "9"
-			(uuid "dfd50b6c-1d60-4dda-bf07-e3594774d1f4")
+			(uuid "dfd50b6c-1d60-4dda-bf07-e3594774d1f6")
 		)
 		(pin "1"
-			(uuid "79d2b49b-6fec-48ff-b45c-c131f96baef7")
+			(uuid "79d2b49b-6fec-48ff-b45c-c131f96baef9")
 		)
 		(pin "2"
-			(uuid "a36887ef-4f0d-4a33-ad13-d9cbeacf038b")
+			(uuid "a36887ef-4f0d-4a33-ad13-d9cbeacf038d")
 		)
 		(pin "12"
-			(uuid "c94da62e-6907-42cc-ac95-6c108c7cdfbb")
+			(uuid "c94da62e-6907-42cc-ac95-6c108c7cdfbd")
 		)
 		(instances
 			(project ""
@@ -14076,7 +14052,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+		(property "Footprint" "Capacitor_THT:C_Rect_L7.0mm_W2.5mm_P5.00mm"
 			(at 153.3652 236.22 0)
 			(effects
 				(font
@@ -14129,24 +14105,24 @@
 		(dnp no)
 		(uuid "592687c2-579e-4765-9e5b-4162f7812c84")
 		(property "Reference" "RV13"
-			(at 139.7 191.7701 0)
+			(at 133.35 190.5 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Value" "B100K"
-			(at 139.7 189.2301 0)
+			(at 133.35 193.04 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
-		(property "Footprint" "Potentiometer_THT:Potentiometer_Alps_RK09K_Single_Vertical"
+		(property "Footprint" "majestic:RK09K"
 			(at 142.24 190.5 0)
 			(effects
 				(font
@@ -14164,13 +14140,12 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Potentiometer"
-			(at 142.24 190.5 0)
+		(property "Description" "FM A-B"
+			(at 136.144 188.468 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -14209,7 +14184,7 @@
 				)
 			)
 		)
-		(property "Value" "SW_SPST"
+		(property "Value" "SYNC A-B"
 			(at 265.43 190.5 0)
 			(effects
 				(font
@@ -14487,7 +14462,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-14_W7.62mm_Socket_LongPads"
+		(property "Footprint" "Package_DIP:DIP-14_W7.62mm"
 			(at 214.63 248.92 0)
 			(effects
 				(font
@@ -14521,46 +14496,116 @@
 			(uuid "3e59a13b-34e6-4624-9076-b5a6e41ad88f")
 		)
 		(pin "11"
-			(uuid "285aec91-8a76-44fc-af14-34bbbd1289d3")
+			(uuid "285aec91-8a76-44fc-af14-34bbbd1289d6")
 		)
 		(pin "10"
-			(uuid "2acc9b5f-928e-494e-98d0-5f7751f1131b")
+			(uuid "2acc9b5f-928e-494e-98d0-5f7751f1131e")
 		)
 		(pin "3"
-			(uuid "c0742f37-e1ca-4fac-8a24-4b4fcb6dcd56")
+			(uuid "c0742f37-e1ca-4fac-8a24-4b4fcb6dcd59")
 		)
 		(pin "5"
 			(uuid "79c8e05f-68ac-4b57-9f84-863db13b5261")
 		)
 		(pin "14"
-			(uuid "c2e3abfa-679e-4fa5-99db-1a09b29d8313")
+			(uuid "c2e3abfa-679e-4fa5-99db-1a09b29d8316")
 		)
 		(pin "13"
-			(uuid "cf065dc8-e652-47e1-87e1-960dc7df8ea7")
+			(uuid "cf065dc8-e652-47e1-87e1-960dc7df8eaa")
 		)
 		(pin "8"
-			(uuid "156fcd8c-8a57-4286-a652-a26bb38c4714")
+			(uuid "156fcd8c-8a57-4286-a652-a26bb38c4717")
 		)
 		(pin "4"
-			(uuid "4aedd39f-cae8-46c4-8d22-777191f6112e")
+			(uuid "4aedd39f-cae8-46c4-8d22-777191f61131")
 		)
 		(pin "9"
-			(uuid "dfd50b6c-1d60-4dda-bf07-e3594774d1f4")
+			(uuid "dfd50b6c-1d60-4dda-bf07-e3594774d1f7")
 		)
 		(pin "1"
-			(uuid "79d2b49b-6fec-48ff-b45c-c131f96baef7")
+			(uuid "79d2b49b-6fec-48ff-b45c-c131f96baefa")
 		)
 		(pin "2"
-			(uuid "a36887ef-4f0d-4a33-ad13-d9cbeacf038b")
+			(uuid "a36887ef-4f0d-4a33-ad13-d9cbeacf038e")
 		)
 		(pin "12"
-			(uuid "c94da62e-6907-42cc-ac95-6c108c7cdfbb")
+			(uuid "c94da62e-6907-42cc-ac95-6c108c7cdfbe")
 		)
 		(instances
 			(project "lunetta"
 				(path "/7503a4aa-ef9b-49cb-a797-cf6b6094c20a"
 					(reference "U4")
 					(unit 5)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:BAT42")
+		(at 142.24 39.37 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5a872b4d-55f9-4d7e-87bb-d464effc694a")
+		(property "Reference" "D2"
+			(at 146.05 37.7824 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BAT42"
+			(at 146.05 40.3224 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "majestic:DO-35"
+			(at 137.795 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://www.vishay.com/docs/85660/bat42.pdf"
+			(at 142.24 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "30V 0.2A Small Signal Schottky Diode, DO-35"
+			(at 142.24 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "04144f92-8031-40cb-9fe9-ff2a318f9801")
+		)
+		(pin "1"
+			(uuid "65bcccfe-3c23-4499-b9ef-67a123359d2f")
+		)
+		(instances
+			(project "lunetta"
+				(path "/7503a4aa-ef9b-49cb-a797-cf6b6094c20a"
+					(reference "D2")
+					(unit 1)
 				)
 			)
 		)
@@ -14792,7 +14837,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm"
 			(at 240.9952 106.68 0)
 			(effects
 				(font
@@ -14859,7 +14904,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "majestic:Resistor 6.3x2.5"
 			(at 209.55 188.722 90)
 			(effects
 				(font
@@ -14927,7 +14972,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-14_W7.62mm_Socket_LongPads"
+		(property "Footprint" "Package_DIP:DIP-14_W7.62mm"
 			(at 48.26 97.79 0)
 			(effects
 				(font
@@ -14955,46 +15000,46 @@
 			)
 		)
 		(pin "13"
-			(uuid "e188e674-affc-46dd-9c87-b7180b779340")
+			(uuid "e188e674-affc-46dd-9c87-b7180b779342")
 		)
 		(pin "7"
-			(uuid "96598659-8bdc-402a-882e-6b0136d438ce")
+			(uuid "96598659-8bdc-402a-882e-6b0136d438d0")
 		)
 		(pin "14"
-			(uuid "3120ad51-2204-4f8f-8402-cadc0062f5b0")
+			(uuid "3120ad51-2204-4f8f-8402-cadc0062f5b2")
 		)
 		(pin "11"
-			(uuid "113f2f24-388a-44f8-8f13-fa1d20cc835d")
+			(uuid "113f2f24-388a-44f8-8f13-fa1d20cc835f")
 		)
 		(pin "9"
-			(uuid "db3dff87-76eb-4965-9e43-1e36fb8dbb1d")
+			(uuid "db3dff87-76eb-4965-9e43-1e36fb8dbb1f")
 		)
 		(pin "8"
-			(uuid "e57cf93f-9da4-4450-a95a-aba00df064eb")
+			(uuid "e57cf93f-9da4-4450-a95a-aba00df064ed")
 		)
 		(pin "6"
-			(uuid "532c5c06-ff50-4cef-935e-ddb6c1b0583f")
+			(uuid "532c5c06-ff50-4cef-935e-ddb6c1b05841")
 		)
 		(pin "5"
-			(uuid "b85e507c-f215-4188-b0ff-1f650636926b")
+			(uuid "b85e507c-f215-4188-b0ff-1f650636926d")
 		)
 		(pin "4"
-			(uuid "0e8573ee-6ae9-457d-b350-5b49bd8b1636")
+			(uuid "0e8573ee-6ae9-457d-b350-5b49bd8b1638")
 		)
 		(pin "3"
-			(uuid "0246643c-8504-4d71-9be2-5550eee50b7c")
+			(uuid "0246643c-8504-4d71-9be2-5550eee50b7e")
 		)
 		(pin "2"
-			(uuid "e47bba14-7292-4051-8fb3-c54e12cdc94b")
+			(uuid "e47bba14-7292-4051-8fb3-c54e12cdc94d")
 		)
 		(pin "1"
-			(uuid "9a7c0d9d-74d7-4288-aa9c-bcfaa301108d")
+			(uuid "9a7c0d9d-74d7-4288-aa9c-bcfaa301108f")
 		)
 		(pin "12"
-			(uuid "67dee041-44e7-4c02-b248-7a882c3cad8b")
+			(uuid "67dee041-44e7-4c02-b248-7a882c3cad8d")
 		)
 		(pin "10"
-			(uuid "4b3a579c-55bc-4e26-86f9-67af5641973c")
+			(uuid "4b3a579c-55bc-4e26-86f9-67af5641973e")
 		)
 		(instances
 			(project ""
@@ -15031,7 +15076,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-14_W7.62mm_Socket_LongPads"
+		(property "Footprint" "Package_DIP:DIP-14_W7.62mm"
 			(at 360.68 233.68 0)
 			(effects
 				(font
@@ -15059,46 +15104,46 @@
 			)
 		)
 		(pin "2"
-			(uuid "d20bf604-e59e-4067-bc34-db3ae43e448f")
+			(uuid "d20bf604-e59e-4067-bc34-db3ae43e4491")
 		)
 		(pin "7"
-			(uuid "159f0d24-9ce7-4d6e-83b7-bff2aa15345b")
+			(uuid "159f0d24-9ce7-4d6e-83b7-bff2aa15345d")
 		)
 		(pin "11"
-			(uuid "788ebd43-578e-425f-9137-ab36e034ab7e")
+			(uuid "788ebd43-578e-425f-9137-ab36e034ab80")
 		)
 		(pin "5"
-			(uuid "5f247c15-a07a-4e70-886d-bb578620f30b")
+			(uuid "5f247c15-a07a-4e70-886d-bb578620f30d")
 		)
 		(pin "3"
-			(uuid "45fef432-8bee-4640-961a-1eec4ab5cc89")
+			(uuid "45fef432-8bee-4640-961a-1eec4ab5cc8b")
 		)
 		(pin "6"
-			(uuid "3eb23e55-e711-4418-82e1-d473584e860d")
+			(uuid "3eb23e55-e711-4418-82e1-d473584e860f")
 		)
 		(pin "13"
-			(uuid "59055965-e30c-407b-b956-cfdbfb4d0026")
+			(uuid "59055965-e30c-407b-b956-cfdbfb4d0028")
 		)
 		(pin "1"
-			(uuid "e159d73a-dca0-4526-b0e8-8535e836f783")
+			(uuid "e159d73a-dca0-4526-b0e8-8535e836f785")
 		)
 		(pin "10"
-			(uuid "0e87bf0b-9f5a-4deb-96d1-d4888e9102c0")
+			(uuid "0e87bf0b-9f5a-4deb-96d1-d4888e9102c2")
 		)
 		(pin "14"
-			(uuid "b3f9220e-1fab-467f-9044-040aead8681b")
+			(uuid "b3f9220e-1fab-467f-9044-040aead8681d")
 		)
 		(pin "9"
-			(uuid "84c898c5-c162-494a-820b-b4e94317b380")
+			(uuid "84c898c5-c162-494a-820b-b4e94317b382")
 		)
 		(pin "12"
-			(uuid "2ad422dd-87a8-4f99-877f-c377a84e8745")
+			(uuid "2ad422dd-87a8-4f99-877f-c377a84e8747")
 		)
 		(pin "4"
-			(uuid "a9c01752-d03e-41a8-b066-9d56281ba5e1")
+			(uuid "a9c01752-d03e-41a8-b066-9d56281ba5e3")
 		)
 		(pin "8"
-			(uuid "06f6ceeb-e7ba-4d08-8e69-87a3b041c80f")
+			(uuid "06f6ceeb-e7ba-4d08-8e69-87a3b041c811")
 		)
 		(instances
 			(project ""
@@ -15203,7 +15248,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+		(property "Footprint" "Capacitor_THT:C_Rect_L7.0mm_W2.5mm_P5.00mm"
 			(at 173.6852 236.22 0)
 			(effects
 				(font
@@ -15337,7 +15382,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "majestic:Resistor 6.3x2.5"
 			(at 167.64 96.012 90)
 			(effects
 				(font
@@ -15380,79 +15425,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Diode:BAT54W")
-		(at 142.24 46.99 270)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "621502aa-bce8-43f4-a5ab-aff77a6fbda2")
-		(property "Reference" "D4"
-			(at 144.78 45.4024 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "BAT54W"
-			(at 144.78 47.9424 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-323_SC-70"
-			(at 137.795 46.99 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/BAT54W_SER.pdf"
-			(at 142.24 46.99 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Schottky barrier diode, SOT-323"
-			(at 142.24 46.99 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "0a783883-fc2b-471c-93d9-e0c63f25b417")
-		)
-		(pin "1"
-			(uuid "c43e9195-e727-45e5-94ff-fd38ffe17989")
-		)
-		(pin "3"
-			(uuid "d837d8af-e6f9-42bc-94b0-98a688086de7")
-		)
-		(instances
-			(project "lunetta"
-				(path "/7503a4aa-ef9b-49cb-a797-cf6b6094c20a"
-					(reference "D4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 193.04 95.25 90)
 		(unit 1)
@@ -15478,7 +15450,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "majestic:Resistor 6.3x2.5"
 			(at 193.04 97.028 90)
 			(effects
 				(font
@@ -15613,7 +15585,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "majestic:Resistor 6.3x2.5"
 			(at 73.66 138.938 90)
 			(effects
 				(font
@@ -15746,7 +15718,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "majestic:Resistor 6.3x2.5"
 			(at 278.13 140.462 90)
 			(effects
 				(font
@@ -16170,7 +16142,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "majestic:Resistor 6.3x2.5"
 			(at 353.06 151.638 90)
 			(effects
 				(font
@@ -16504,7 +16476,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "majestic:Resistor 6.3x2.5"
 			(at 169.672 109.22 90)
 			(effects
 				(font
@@ -16641,7 +16613,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles"
+		(property "Footprint" "majestic:3.5mm jack pcb"
 			(at 344.17 194.31 0)
 			(effects
 				(font
@@ -16684,79 +16656,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Diode:BAT54W")
-		(at 142.24 39.37 270)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "7a8c2399-5a13-4a9c-b279-14c631c5ea23")
-		(property "Reference" "D2"
-			(at 144.78 37.7824 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "BAT54W"
-			(at 144.78 40.3224 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-323_SC-70"
-			(at 137.795 39.37 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/BAT54W_SER.pdf"
-			(at 142.24 39.37 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Schottky barrier diode, SOT-323"
-			(at 142.24 39.37 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "2406950f-a4ec-47c6-b85b-b6a2e1e72944")
-		)
-		(pin "1"
-			(uuid "e73a5b35-28a8-4f51-85f3-a3b31c980fe1")
-		)
-		(pin "3"
-			(uuid "bf908f5f-3167-46f8-9fed-1b2fc407c3a9")
-		)
-		(instances
-			(project "lunetta"
-				(path "/7503a4aa-ef9b-49cb-a797-cf6b6094c20a"
-					(reference "D2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 171.45 83.82 180)
 		(unit 1)
@@ -16781,7 +16680,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "majestic:Resistor 6.3x2.5"
 			(at 173.228 83.82 90)
 			(effects
 				(font
@@ -16841,7 +16740,7 @@
 				)
 			)
 		)
-		(property "Value" "SW_SPDT_MSM"
+		(property "Value" "MOD A SOURCE"
 			(at 69.85 180.34 0)
 			(effects
 				(font
@@ -16920,7 +16819,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-14_W7.62mm_Socket_LongPads"
+		(property "Footprint" "Package_DIP:DIP-14_W7.62mm"
 			(at 378.46 233.68 0)
 			(effects
 				(font
@@ -16948,46 +16847,46 @@
 			)
 		)
 		(pin "2"
-			(uuid "d20bf604-e59e-4067-bc34-db3ae43e448f")
+			(uuid "d20bf604-e59e-4067-bc34-db3ae43e4492")
 		)
 		(pin "7"
-			(uuid "159f0d24-9ce7-4d6e-83b7-bff2aa15345b")
+			(uuid "159f0d24-9ce7-4d6e-83b7-bff2aa15345e")
 		)
 		(pin "11"
-			(uuid "788ebd43-578e-425f-9137-ab36e034ab7e")
+			(uuid "788ebd43-578e-425f-9137-ab36e034ab81")
 		)
 		(pin "5"
-			(uuid "5f247c15-a07a-4e70-886d-bb578620f30b")
+			(uuid "5f247c15-a07a-4e70-886d-bb578620f30e")
 		)
 		(pin "3"
-			(uuid "45fef432-8bee-4640-961a-1eec4ab5cc89")
+			(uuid "45fef432-8bee-4640-961a-1eec4ab5cc8c")
 		)
 		(pin "6"
-			(uuid "3eb23e55-e711-4418-82e1-d473584e860d")
+			(uuid "3eb23e55-e711-4418-82e1-d473584e8610")
 		)
 		(pin "13"
-			(uuid "59055965-e30c-407b-b956-cfdbfb4d0026")
+			(uuid "59055965-e30c-407b-b956-cfdbfb4d0029")
 		)
 		(pin "1"
-			(uuid "e159d73a-dca0-4526-b0e8-8535e836f783")
+			(uuid "e159d73a-dca0-4526-b0e8-8535e836f786")
 		)
 		(pin "10"
-			(uuid "0e87bf0b-9f5a-4deb-96d1-d4888e9102c0")
+			(uuid "0e87bf0b-9f5a-4deb-96d1-d4888e9102c3")
 		)
 		(pin "14"
-			(uuid "b3f9220e-1fab-467f-9044-040aead8681b")
+			(uuid "b3f9220e-1fab-467f-9044-040aead8681e")
 		)
 		(pin "9"
-			(uuid "84c898c5-c162-494a-820b-b4e94317b380")
+			(uuid "84c898c5-c162-494a-820b-b4e94317b383")
 		)
 		(pin "12"
-			(uuid "2ad422dd-87a8-4f99-877f-c377a84e8745")
+			(uuid "2ad422dd-87a8-4f99-877f-c377a84e8748")
 		)
 		(pin "4"
-			(uuid "a9c01752-d03e-41a8-b066-9d56281ba5e1")
+			(uuid "a9c01752-d03e-41a8-b066-9d56281ba5e4")
 		)
 		(pin "8"
-			(uuid "06f6ceeb-e7ba-4d08-8e69-87a3b041c80f")
+			(uuid "06f6ceeb-e7ba-4d08-8e69-87a3b041c812")
 		)
 		(instances
 			(project ""
@@ -17155,7 +17054,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "majestic:Resistor 6.3x2.5"
 			(at 153.67 150.368 90)
 			(effects
 				(font
@@ -17288,7 +17187,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "majestic:Resistor 6.3x2.5"
 			(at 279.4 37.338 90)
 			(effects
 				(font
@@ -17356,7 +17255,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-14_W7.62mm_Socket_LongPads"
+		(property "Footprint" "Package_DIP:DIP-14_W7.62mm"
 			(at 250.19 153.67 0)
 			(effects
 				(font
@@ -17384,37 +17283,37 @@
 			)
 		)
 		(pin "6"
-			(uuid "61e824a2-9ac0-4c56-bed9-8b20cde3d4e1")
+			(uuid "61e824a2-9ac0-4c56-bed9-8b20cde3d4e2")
 		)
 		(pin "7"
-			(uuid "3e59a13b-34e6-4624-9076-b5a6e41ad88f")
+			(uuid "3e59a13b-34e6-4624-9076-b5a6e41ad890")
 		)
 		(pin "11"
-			(uuid "285aec91-8a76-44fc-af14-34bbbd1289d3")
+			(uuid "285aec91-8a76-44fc-af14-34bbbd1289d7")
 		)
 		(pin "10"
-			(uuid "2acc9b5f-928e-494e-98d0-5f7751f1131b")
+			(uuid "2acc9b5f-928e-494e-98d0-5f7751f1131f")
 		)
 		(pin "3"
 			(uuid "d6334eb2-5819-412b-abe0-c0aabcf95265")
 		)
 		(pin "5"
-			(uuid "79c8e05f-68ac-4b57-9f84-863db13b5261")
+			(uuid "79c8e05f-68ac-4b57-9f84-863db13b5262")
 		)
 		(pin "14"
-			(uuid "c2e3abfa-679e-4fa5-99db-1a09b29d8313")
+			(uuid "c2e3abfa-679e-4fa5-99db-1a09b29d8317")
 		)
 		(pin "13"
-			(uuid "cf065dc8-e652-47e1-87e1-960dc7df8ea7")
+			(uuid "cf065dc8-e652-47e1-87e1-960dc7df8eab")
 		)
 		(pin "8"
-			(uuid "156fcd8c-8a57-4286-a652-a26bb38c4714")
+			(uuid "156fcd8c-8a57-4286-a652-a26bb38c4718")
 		)
 		(pin "4"
-			(uuid "4aedd39f-cae8-46c4-8d22-777191f6112e")
+			(uuid "4aedd39f-cae8-46c4-8d22-777191f61132")
 		)
 		(pin "9"
-			(uuid "dfd50b6c-1d60-4dda-bf07-e3594774d1f4")
+			(uuid "dfd50b6c-1d60-4dda-bf07-e3594774d1f8")
 		)
 		(pin "1"
 			(uuid "faa421d1-e356-4f4b-a806-44c08f0accec")
@@ -17423,7 +17322,7 @@
 			(uuid "c667fcdd-25f8-4930-9ad4-1013340469f3")
 		)
 		(pin "12"
-			(uuid "c94da62e-6907-42cc-ac95-6c108c7cdfbb")
+			(uuid "c94da62e-6907-42cc-ac95-6c108c7cdfbf")
 		)
 		(instances
 			(project "lunetta"
@@ -17462,7 +17361,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+		(property "Footprint" "Capacitor_THT:C_Rect_L7.0mm_W2.5mm_P5.00mm"
 			(at 225.7552 259.08 0)
 			(effects
 				(font
@@ -17530,7 +17429,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "majestic:Resistor 6.3x2.5"
 			(at 303.53 30.988 90)
 			(effects
 				(font
@@ -17583,24 +17482,24 @@
 		(dnp no)
 		(uuid "84f925c5-2d82-4845-b847-d10f439c273a")
 		(property "Reference" "RV5"
-			(at 269.24 60.9601 0)
+			(at 263.906 57.912 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Value" "A100K"
-			(at 269.24 58.4201 0)
+			(at 263.906 60.452 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
-		(property "Footprint" "Potentiometer_THT:Potentiometer_Alps_RK09K_Single_Vertical"
+		(property "Footprint" "majestic:RK09K"
 			(at 271.78 59.69 0)
 			(effects
 				(font
@@ -17618,13 +17517,12 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Potentiometer"
-			(at 271.78 59.69 0)
+		(property "Description" "VOL B"
+			(at 266.446 55.372 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -17640,6 +17538,76 @@
 			(project "lunetta"
 				(path "/7503a4aa-ef9b-49cb-a797-cf6b6094c20a"
 					(reference "RV5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:BAT42")
+		(at 19.05 39.37 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8557188d-8284-469b-83bd-cac46ca2f80f")
+		(property "Reference" "D1"
+			(at 22.86 37.7824 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BAT42"
+			(at 22.86 40.3224 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "majestic:DO-35"
+			(at 14.605 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://www.vishay.com/docs/85660/bat42.pdf"
+			(at 19.05 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "30V 0.2A Small Signal Schottky Diode, DO-35"
+			(at 19.05 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "9a67f647-5034-46e5-9261-9819cac64298")
+		)
+		(pin "1"
+			(uuid "d17151b6-4348-4d0e-ac6a-6e750040bef3")
+		)
+		(instances
+			(project "lunetta"
+				(path "/7503a4aa-ef9b-49cb-a797-cf6b6094c20a"
+					(reference "D1")
 					(unit 1)
 				)
 			)
@@ -17673,7 +17641,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles"
+		(property "Footprint" "majestic:3.5mm jack pcb"
 			(at 100.33 144.78 0)
 			(effects
 				(font
@@ -17741,7 +17709,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal"
+		(property "Footprint" "majestic:DO-41"
 			(at 57.15 239.395 0)
 			(effects
 				(font
@@ -17809,7 +17777,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-14_W7.62mm_Socket_LongPads"
+		(property "Footprint" "Package_DIP:DIP-14_W7.62mm"
 			(at 326.39 43.18 0)
 			(effects
 				(font
@@ -17837,46 +17805,46 @@
 			)
 		)
 		(pin "6"
-			(uuid "61e824a2-9ac0-4c56-bed9-8b20cde3d4e1")
+			(uuid "61e824a2-9ac0-4c56-bed9-8b20cde3d4e3")
 		)
 		(pin "7"
-			(uuid "3e59a13b-34e6-4624-9076-b5a6e41ad88f")
+			(uuid "3e59a13b-34e6-4624-9076-b5a6e41ad891")
 		)
 		(pin "11"
-			(uuid "285aec91-8a76-44fc-af14-34bbbd1289d3")
+			(uuid "285aec91-8a76-44fc-af14-34bbbd1289d8")
 		)
 		(pin "10"
-			(uuid "2acc9b5f-928e-494e-98d0-5f7751f1131b")
+			(uuid "2acc9b5f-928e-494e-98d0-5f7751f11320")
 		)
 		(pin "3"
-			(uuid "d6334eb2-5819-412b-abe0-c0aabcf95265")
+			(uuid "d6334eb2-5819-412b-abe0-c0aabcf95266")
 		)
 		(pin "5"
-			(uuid "79c8e05f-68ac-4b57-9f84-863db13b5261")
+			(uuid "79c8e05f-68ac-4b57-9f84-863db13b5263")
 		)
 		(pin "14"
-			(uuid "c2e3abfa-679e-4fa5-99db-1a09b29d8313")
+			(uuid "c2e3abfa-679e-4fa5-99db-1a09b29d8318")
 		)
 		(pin "13"
-			(uuid "cf065dc8-e652-47e1-87e1-960dc7df8ea7")
+			(uuid "cf065dc8-e652-47e1-87e1-960dc7df8eac")
 		)
 		(pin "8"
-			(uuid "156fcd8c-8a57-4286-a652-a26bb38c4714")
+			(uuid "156fcd8c-8a57-4286-a652-a26bb38c4719")
 		)
 		(pin "4"
-			(uuid "4aedd39f-cae8-46c4-8d22-777191f6112e")
+			(uuid "4aedd39f-cae8-46c4-8d22-777191f61133")
 		)
 		(pin "9"
-			(uuid "dfd50b6c-1d60-4dda-bf07-e3594774d1f4")
+			(uuid "dfd50b6c-1d60-4dda-bf07-e3594774d1f9")
 		)
 		(pin "1"
-			(uuid "faa421d1-e356-4f4b-a806-44c08f0accec")
+			(uuid "faa421d1-e356-4f4b-a806-44c08f0acced")
 		)
 		(pin "2"
-			(uuid "c667fcdd-25f8-4930-9ad4-1013340469f3")
+			(uuid "c667fcdd-25f8-4930-9ad4-1013340469f4")
 		)
 		(pin "12"
-			(uuid "c94da62e-6907-42cc-ac95-6c108c7cdfbb")
+			(uuid "c94da62e-6907-42cc-ac95-6c108c7cdfc0")
 		)
 		(instances
 			(project "lunetta"
@@ -17898,24 +17866,24 @@
 		(dnp no)
 		(uuid "86d2f538-63b9-4228-ac8b-21b869c30060")
 		(property "Reference" "RV11"
-			(at 21.59 191.7701 0)
+			(at 15.748 190.5 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Value" "B100K"
-			(at 21.59 189.2301 0)
+			(at 15.748 193.04 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
-		(property "Footprint" "Potentiometer_THT:Potentiometer_Alps_RK09K_Single_Vertical"
+		(property "Footprint" "majestic:RK09K"
 			(at 24.13 190.5 0)
 			(effects
 				(font
@@ -17933,13 +17901,12 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Potentiometer"
-			(at 24.13 190.5 0)
+		(property "Description" "FM B-A"
+			(at 18.542 188.214 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -17986,7 +17953,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "majestic:Resistor 6.3x2.5"
 			(at 143.51 150.368 90)
 			(effects
 				(font
@@ -18054,7 +18021,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-14_W7.62mm_Socket_LongPads"
+		(property "Footprint" "Package_DIP:DIP-14_W7.62mm"
 			(at 281.94 99.06 0)
 			(effects
 				(font
@@ -18082,46 +18049,46 @@
 			)
 		)
 		(pin "6"
-			(uuid "61e824a2-9ac0-4c56-bed9-8b20cde3d4e1")
+			(uuid "61e824a2-9ac0-4c56-bed9-8b20cde3d4e4")
 		)
 		(pin "7"
-			(uuid "3e59a13b-34e6-4624-9076-b5a6e41ad88f")
+			(uuid "3e59a13b-34e6-4624-9076-b5a6e41ad892")
 		)
 		(pin "11"
-			(uuid "285aec91-8a76-44fc-af14-34bbbd1289d3")
+			(uuid "285aec91-8a76-44fc-af14-34bbbd1289d9")
 		)
 		(pin "10"
-			(uuid "2acc9b5f-928e-494e-98d0-5f7751f1131b")
+			(uuid "2acc9b5f-928e-494e-98d0-5f7751f11321")
 		)
 		(pin "3"
-			(uuid "c0742f37-e1ca-4fac-8a24-4b4fcb6dcd56")
+			(uuid "c0742f37-e1ca-4fac-8a24-4b4fcb6dcd5a")
 		)
 		(pin "5"
-			(uuid "79c8e05f-68ac-4b57-9f84-863db13b5261")
+			(uuid "79c8e05f-68ac-4b57-9f84-863db13b5264")
 		)
 		(pin "14"
-			(uuid "c2e3abfa-679e-4fa5-99db-1a09b29d8313")
+			(uuid "c2e3abfa-679e-4fa5-99db-1a09b29d8319")
 		)
 		(pin "13"
-			(uuid "cf065dc8-e652-47e1-87e1-960dc7df8ea7")
+			(uuid "cf065dc8-e652-47e1-87e1-960dc7df8ead")
 		)
 		(pin "8"
-			(uuid "156fcd8c-8a57-4286-a652-a26bb38c4714")
+			(uuid "156fcd8c-8a57-4286-a652-a26bb38c471a")
 		)
 		(pin "4"
-			(uuid "4aedd39f-cae8-46c4-8d22-777191f6112e")
+			(uuid "4aedd39f-cae8-46c4-8d22-777191f61134")
 		)
 		(pin "9"
-			(uuid "dfd50b6c-1d60-4dda-bf07-e3594774d1f4")
+			(uuid "dfd50b6c-1d60-4dda-bf07-e3594774d1fa")
 		)
 		(pin "1"
-			(uuid "79d2b49b-6fec-48ff-b45c-c131f96baef7")
+			(uuid "79d2b49b-6fec-48ff-b45c-c131f96baefb")
 		)
 		(pin "2"
-			(uuid "a36887ef-4f0d-4a33-ad13-d9cbeacf038b")
+			(uuid "a36887ef-4f0d-4a33-ad13-d9cbeacf038f")
 		)
 		(pin "12"
-			(uuid "c94da62e-6907-42cc-ac95-6c108c7cdfbb")
+			(uuid "c94da62e-6907-42cc-ac95-6c108c7cdfc1")
 		)
 		(instances
 			(project "lunetta"
@@ -18151,7 +18118,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SW_SPST"
+		(property "Value" "GLIDE A"
 			(at 101.6 204.4699 90)
 			(effects
 				(font
@@ -18230,7 +18197,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "majestic:Resistor 6.3x2.5"
 			(at 205.232 54.61 90)
 			(effects
 				(font
@@ -18300,7 +18267,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-14_W7.62mm_Socket_LongPads"
+		(property "Footprint" "Package_DIP:DIP-14_W7.62mm"
 			(at 167.64 251.46 0)
 			(effects
 				(font
@@ -18328,46 +18295,46 @@
 			)
 		)
 		(pin "2"
-			(uuid "d20bf604-e59e-4067-bc34-db3ae43e448f")
+			(uuid "d20bf604-e59e-4067-bc34-db3ae43e4493")
 		)
 		(pin "7"
-			(uuid "159f0d24-9ce7-4d6e-83b7-bff2aa15345b")
+			(uuid "159f0d24-9ce7-4d6e-83b7-bff2aa15345f")
 		)
 		(pin "11"
-			(uuid "788ebd43-578e-425f-9137-ab36e034ab7e")
+			(uuid "788ebd43-578e-425f-9137-ab36e034ab82")
 		)
 		(pin "5"
-			(uuid "5f247c15-a07a-4e70-886d-bb578620f30b")
+			(uuid "5f247c15-a07a-4e70-886d-bb578620f30f")
 		)
 		(pin "3"
-			(uuid "45fef432-8bee-4640-961a-1eec4ab5cc89")
+			(uuid "45fef432-8bee-4640-961a-1eec4ab5cc8d")
 		)
 		(pin "6"
-			(uuid "3eb23e55-e711-4418-82e1-d473584e860d")
+			(uuid "3eb23e55-e711-4418-82e1-d473584e8611")
 		)
 		(pin "13"
-			(uuid "59055965-e30c-407b-b956-cfdbfb4d0026")
+			(uuid "59055965-e30c-407b-b956-cfdbfb4d002a")
 		)
 		(pin "1"
-			(uuid "e159d73a-dca0-4526-b0e8-8535e836f783")
+			(uuid "e159d73a-dca0-4526-b0e8-8535e836f787")
 		)
 		(pin "10"
-			(uuid "0e87bf0b-9f5a-4deb-96d1-d4888e9102c0")
+			(uuid "0e87bf0b-9f5a-4deb-96d1-d4888e9102c4")
 		)
 		(pin "14"
-			(uuid "b3f9220e-1fab-467f-9044-040aead8681b")
+			(uuid "b3f9220e-1fab-467f-9044-040aead8681f")
 		)
 		(pin "9"
-			(uuid "84c898c5-c162-494a-820b-b4e94317b380")
+			(uuid "84c898c5-c162-494a-820b-b4e94317b384")
 		)
 		(pin "12"
-			(uuid "2ad422dd-87a8-4f99-877f-c377a84e8745")
+			(uuid "2ad422dd-87a8-4f99-877f-c377a84e8749")
 		)
 		(pin "4"
-			(uuid "a9c01752-d03e-41a8-b066-9d56281ba5e1")
+			(uuid "a9c01752-d03e-41a8-b066-9d56281ba5e5")
 		)
 		(pin "8"
-			(uuid "06f6ceeb-e7ba-4d08-8e69-87a3b041c80f")
+			(uuid "06f6ceeb-e7ba-4d08-8e69-87a3b041c813")
 		)
 		(instances
 			(project ""
@@ -18403,7 +18370,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "majestic:Resistor 6.3x2.5"
 			(at 309.372 185.42 90)
 			(effects
 				(font
@@ -18474,7 +18441,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-14_W7.62mm_Socket_LongPads"
+		(property "Footprint" "Package_DIP:DIP-14_W7.62mm"
 			(at 237.49 248.92 0)
 			(effects
 				(font
@@ -18502,46 +18469,46 @@
 			)
 		)
 		(pin "6"
-			(uuid "61e824a2-9ac0-4c56-bed9-8b20cde3d4e1")
+			(uuid "61e824a2-9ac0-4c56-bed9-8b20cde3d4e5")
 		)
 		(pin "7"
-			(uuid "3e59a13b-34e6-4624-9076-b5a6e41ad88f")
+			(uuid "3e59a13b-34e6-4624-9076-b5a6e41ad893")
 		)
 		(pin "11"
-			(uuid "285aec91-8a76-44fc-af14-34bbbd1289d3")
+			(uuid "285aec91-8a76-44fc-af14-34bbbd1289da")
 		)
 		(pin "10"
-			(uuid "2acc9b5f-928e-494e-98d0-5f7751f1131b")
+			(uuid "2acc9b5f-928e-494e-98d0-5f7751f11322")
 		)
 		(pin "3"
-			(uuid "d6334eb2-5819-412b-abe0-c0aabcf95265")
+			(uuid "d6334eb2-5819-412b-abe0-c0aabcf95267")
 		)
 		(pin "5"
-			(uuid "79c8e05f-68ac-4b57-9f84-863db13b5261")
+			(uuid "79c8e05f-68ac-4b57-9f84-863db13b5265")
 		)
 		(pin "14"
-			(uuid "c2e3abfa-679e-4fa5-99db-1a09b29d8313")
+			(uuid "c2e3abfa-679e-4fa5-99db-1a09b29d831a")
 		)
 		(pin "13"
-			(uuid "cf065dc8-e652-47e1-87e1-960dc7df8ea7")
+			(uuid "cf065dc8-e652-47e1-87e1-960dc7df8eae")
 		)
 		(pin "8"
-			(uuid "156fcd8c-8a57-4286-a652-a26bb38c4714")
+			(uuid "156fcd8c-8a57-4286-a652-a26bb38c471b")
 		)
 		(pin "4"
-			(uuid "4aedd39f-cae8-46c4-8d22-777191f6112e")
+			(uuid "4aedd39f-cae8-46c4-8d22-777191f61135")
 		)
 		(pin "9"
-			(uuid "dfd50b6c-1d60-4dda-bf07-e3594774d1f4")
+			(uuid "dfd50b6c-1d60-4dda-bf07-e3594774d1fb")
 		)
 		(pin "1"
-			(uuid "faa421d1-e356-4f4b-a806-44c08f0accec")
+			(uuid "faa421d1-e356-4f4b-a806-44c08f0accee")
 		)
 		(pin "2"
-			(uuid "c667fcdd-25f8-4930-9ad4-1013340469f3")
+			(uuid "c667fcdd-25f8-4930-9ad4-1013340469f5")
 		)
 		(pin "12"
-			(uuid "c94da62e-6907-42cc-ac95-6c108c7cdfbb")
+			(uuid "c94da62e-6907-42cc-ac95-6c108c7cdfc2")
 		)
 		(instances
 			(project "lunetta"
@@ -18580,7 +18547,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
+		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline_Wide"
 			(at 384.81 151.765 0)
 			(effects
 				(font
@@ -18671,7 +18638,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "majestic:Resistor 6.3x2.5"
 			(at 62.23 138.938 90)
 			(effects
 				(font
@@ -18732,7 +18699,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SW_SPST"
+		(property "Value" "RANGE 3"
 			(at 242.57 113.0299 90)
 			(effects
 				(font
@@ -18811,7 +18778,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles"
+		(property "Footprint" "majestic:3.5mm jack pcb"
 			(at 132.08 148.59 0)
 			(effects
 				(font
@@ -18945,7 +18912,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "majestic:Resistor 6.3x2.5"
 			(at 271.78 97.282 90)
 			(effects
 				(font
@@ -19080,7 +19047,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Potentiometer_THT:Potentiometer_Alps_RK09K_Single_Vertical"
+		(property "Footprint" "majestic:RK09K"
 			(at 252.73 88.9 0)
 			(effects
 				(font
@@ -19098,13 +19065,12 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Potentiometer"
-			(at 252.73 88.9 0)
+		(property "Description" "RATE 3"
+			(at 252.73 80.264 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -19283,7 +19249,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "majestic:Resistor 6.3x2.5"
 			(at 297.18 98.298 90)
 			(effects
 				(font
@@ -19351,7 +19317,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "majestic:Resistor 6.3x2.5"
 			(at 63.5 96.012 90)
 			(effects
 				(font
@@ -19552,7 +19518,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "majestic:Resistor 6.3x2.5"
 			(at 380.492 140.97 90)
 			(effects
 				(font
@@ -19817,7 +19783,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "majestic:Resistor 6.3x2.5"
 			(at 277.368 85.09 90)
 			(effects
 				(font
@@ -19884,7 +19850,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "majestic:Resistor 6.3x2.5"
 			(at 251.46 145.288 90)
 			(effects
 				(font
@@ -20018,7 +19984,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "majestic:Resistor 6.3x2.5"
 			(at 374.65 112.268 90)
 			(effects
 				(font
@@ -20086,7 +20052,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-14_W7.62mm_Socket_LongPads"
+		(property "Footprint" "Package_DIP:DIP-14_W7.62mm"
 			(at 361.95 113.03 0)
 			(effects
 				(font
@@ -20114,46 +20080,46 @@
 			)
 		)
 		(pin "6"
-			(uuid "61e824a2-9ac0-4c56-bed9-8b20cde3d4e1")
+			(uuid "61e824a2-9ac0-4c56-bed9-8b20cde3d4e6")
 		)
 		(pin "7"
-			(uuid "3e59a13b-34e6-4624-9076-b5a6e41ad88f")
+			(uuid "3e59a13b-34e6-4624-9076-b5a6e41ad894")
 		)
 		(pin "11"
-			(uuid "285aec91-8a76-44fc-af14-34bbbd1289d3")
+			(uuid "285aec91-8a76-44fc-af14-34bbbd1289db")
 		)
 		(pin "10"
-			(uuid "2acc9b5f-928e-494e-98d0-5f7751f1131b")
+			(uuid "2acc9b5f-928e-494e-98d0-5f7751f11323")
 		)
 		(pin "3"
-			(uuid "c0742f37-e1ca-4fac-8a24-4b4fcb6dcd56")
+			(uuid "c0742f37-e1ca-4fac-8a24-4b4fcb6dcd5b")
 		)
 		(pin "5"
-			(uuid "79c8e05f-68ac-4b57-9f84-863db13b5261")
+			(uuid "79c8e05f-68ac-4b57-9f84-863db13b5266")
 		)
 		(pin "14"
-			(uuid "c2e3abfa-679e-4fa5-99db-1a09b29d8313")
+			(uuid "c2e3abfa-679e-4fa5-99db-1a09b29d831b")
 		)
 		(pin "13"
-			(uuid "cf065dc8-e652-47e1-87e1-960dc7df8ea7")
+			(uuid "cf065dc8-e652-47e1-87e1-960dc7df8eaf")
 		)
 		(pin "8"
-			(uuid "156fcd8c-8a57-4286-a652-a26bb38c4714")
+			(uuid "156fcd8c-8a57-4286-a652-a26bb38c471c")
 		)
 		(pin "4"
-			(uuid "4aedd39f-cae8-46c4-8d22-777191f6112e")
+			(uuid "4aedd39f-cae8-46c4-8d22-777191f61136")
 		)
 		(pin "9"
-			(uuid "dfd50b6c-1d60-4dda-bf07-e3594774d1f4")
+			(uuid "dfd50b6c-1d60-4dda-bf07-e3594774d1fc")
 		)
 		(pin "1"
-			(uuid "79d2b49b-6fec-48ff-b45c-c131f96baef7")
+			(uuid "79d2b49b-6fec-48ff-b45c-c131f96baefc")
 		)
 		(pin "2"
-			(uuid "a36887ef-4f0d-4a33-ad13-d9cbeacf038b")
+			(uuid "a36887ef-4f0d-4a33-ad13-d9cbeacf0390")
 		)
 		(pin "12"
-			(uuid "c94da62e-6907-42cc-ac95-6c108c7cdfbb")
+			(uuid "c94da62e-6907-42cc-ac95-6c108c7cdfc3")
 		)
 		(instances
 			(project "lunetta"
@@ -20189,7 +20155,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "majestic:Resistor 6.3x2.5"
 			(at 355.092 153.67 90)
 			(effects
 				(font
@@ -20257,7 +20223,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-14_W7.62mm_Socket_LongPads"
+		(property "Footprint" "Package_DIP:DIP-14_W7.62mm"
 			(at 58.42 43.18 0)
 			(effects
 				(font
@@ -20285,46 +20251,46 @@
 			)
 		)
 		(pin "13"
-			(uuid "e188e674-affc-46dd-9c87-b7180b779340")
+			(uuid "e188e674-affc-46dd-9c87-b7180b779343")
 		)
 		(pin "7"
-			(uuid "96598659-8bdc-402a-882e-6b0136d438ce")
+			(uuid "96598659-8bdc-402a-882e-6b0136d438d1")
 		)
 		(pin "14"
-			(uuid "3120ad51-2204-4f8f-8402-cadc0062f5b0")
+			(uuid "3120ad51-2204-4f8f-8402-cadc0062f5b3")
 		)
 		(pin "11"
-			(uuid "113f2f24-388a-44f8-8f13-fa1d20cc835d")
+			(uuid "113f2f24-388a-44f8-8f13-fa1d20cc8360")
 		)
 		(pin "9"
-			(uuid "db3dff87-76eb-4965-9e43-1e36fb8dbb1d")
+			(uuid "db3dff87-76eb-4965-9e43-1e36fb8dbb20")
 		)
 		(pin "8"
-			(uuid "e57cf93f-9da4-4450-a95a-aba00df064eb")
+			(uuid "e57cf93f-9da4-4450-a95a-aba00df064ee")
 		)
 		(pin "6"
-			(uuid "532c5c06-ff50-4cef-935e-ddb6c1b0583f")
+			(uuid "532c5c06-ff50-4cef-935e-ddb6c1b05842")
 		)
 		(pin "5"
-			(uuid "b85e507c-f215-4188-b0ff-1f650636926b")
+			(uuid "b85e507c-f215-4188-b0ff-1f650636926e")
 		)
 		(pin "4"
-			(uuid "0e8573ee-6ae9-457d-b350-5b49bd8b1636")
+			(uuid "0e8573ee-6ae9-457d-b350-5b49bd8b1639")
 		)
 		(pin "3"
-			(uuid "0246643c-8504-4d71-9be2-5550eee50b7c")
+			(uuid "0246643c-8504-4d71-9be2-5550eee50b7f")
 		)
 		(pin "2"
-			(uuid "e47bba14-7292-4051-8fb3-c54e12cdc94b")
+			(uuid "e47bba14-7292-4051-8fb3-c54e12cdc94e")
 		)
 		(pin "1"
-			(uuid "9a7c0d9d-74d7-4288-aa9c-bcfaa301108d")
+			(uuid "9a7c0d9d-74d7-4288-aa9c-bcfaa3011090")
 		)
 		(pin "12"
-			(uuid "67dee041-44e7-4c02-b248-7a882c3cad8b")
+			(uuid "67dee041-44e7-4c02-b248-7a882c3cad8e")
 		)
 		(pin "10"
-			(uuid "4b3a579c-55bc-4e26-86f9-67af5641973c")
+			(uuid "4b3a579c-55bc-4e26-86f9-67af5641973f")
 		)
 		(instances
 			(project ""
@@ -20346,24 +20312,24 @@
 		(dnp no)
 		(uuid "a5c9b9e4-dc79-4c3d-9c93-674c88a0d95b")
 		(property "Reference" "RV9"
-			(at 181.61 143.5101 0)
+			(at 175.768 141.224 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Value" "B100K"
-			(at 181.61 140.9701 0)
+			(at 175.768 143.764 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
-		(property "Footprint" "Potentiometer_THT:Potentiometer_Alps_RK09K_Single_Vertical"
+		(property "Footprint" "majestic:RK09K"
 			(at 184.15 142.24 0)
 			(effects
 				(font
@@ -20381,13 +20347,12 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Potentiometer"
-			(at 184.15 142.24 0)
+		(property "Description" "CV A"
+			(at 178.054 138.938 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -20499,7 +20464,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "majestic:Resistor 6.3x2.5"
 			(at 215.9 33.528 90)
 			(effects
 				(font
@@ -20632,7 +20597,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "majestic:Resistor 6.3x2.5"
 			(at 111.76 188.722 90)
 			(effects
 				(font
@@ -20702,7 +20667,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+		(property "Footprint" "Capacitor_THT:C_Rect_L7.2mm_W5.0mm_P5.00mm"
 			(at 124.1552 105.41 0)
 			(effects
 				(font
@@ -21034,7 +20999,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Potentiometer_THT:Potentiometer_Alps_RK09K_Single_Vertical"
+		(property "Footprint" "majestic:RK09K"
 			(at 148.59 87.63 0)
 			(effects
 				(font
@@ -21052,13 +21017,12 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Potentiometer"
-			(at 148.59 87.63 0)
+		(property "Description" "RATE 2"
+			(at 148.59 78.994 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -21080,17 +21044,17 @@
 		)
 	)
 	(symbol
-		(lib_id "Diode:BAT54W")
-		(at 19.05 46.99 270)
+		(lib_id "Diode:BAT42")
+		(at 142.24 46.99 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "b193e67b-d4a7-407d-8f46-9719345f3dbf")
-		(property "Reference" "D3"
-			(at 21.59 45.4024 90)
+		(uuid "b1f73c52-883b-4018-aa87-78cbfc58f3ed")
+		(property "Reference" "D4"
+			(at 146.05 45.4024 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21098,8 +21062,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BAT54W"
-			(at 21.59 47.9424 90)
+		(property "Value" "BAT42"
+			(at 146.05 47.9424 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21107,8 +21071,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-323_SC-70"
-			(at 14.605 46.99 0)
+		(property "Footprint" "majestic:DO-35"
+			(at 137.795 46.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21116,8 +21080,8 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/BAT54W_SER.pdf"
-			(at 19.05 46.99 0)
+		(property "Datasheet" "http://www.vishay.com/docs/85660/bat42.pdf"
+			(at 142.24 46.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21125,8 +21089,8 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Schottky barrier diode, SOT-323"
-			(at 19.05 46.99 0)
+		(property "Description" "30V 0.2A Small Signal Schottky Diode, DO-35"
+			(at 142.24 46.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21135,18 +21099,15 @@
 			)
 		)
 		(pin "2"
-			(uuid "81c8e93c-8b4b-46c9-916b-dec4281a3e60")
+			(uuid "23f82008-28e6-4ef0-9dda-63bbe153ccab")
 		)
 		(pin "1"
-			(uuid "3ef2de61-d5c5-4cf3-b63f-9b1f429ebe6d")
-		)
-		(pin "3"
-			(uuid "e5437edf-013a-41fe-ba2d-617097f81830")
+			(uuid "72da1779-94a4-4640-83c1-25f3c702de94")
 		)
 		(instances
 			(project "lunetta"
 				(path "/7503a4aa-ef9b-49cb-a797-cf6b6094c20a"
-					(reference "D3")
+					(reference "D4")
 					(unit 1)
 				)
 			)
@@ -21177,7 +21138,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "majestic:Resistor 6.3x2.5"
 			(at 91.44 188.722 90)
 			(effects
 				(font
@@ -21245,7 +21206,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "majestic:Resistor 6.3x2.5"
 			(at 344.17 85.852 90)
 			(effects
 				(font
@@ -21306,7 +21267,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SW_SPST"
+		(property "Value" "GLIDE B"
 			(at 219.71 204.4699 90)
 			(effects
 				(font
@@ -21451,7 +21412,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm"
 			(at 136.8552 105.41 0)
 			(effects
 				(font
@@ -21519,7 +21480,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "majestic:Resistor 6.3x2.5"
 			(at 281.94 196.088 90)
 			(effects
 				(font
@@ -21586,7 +21547,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "majestic:Resistor 6.3x2.5"
 			(at 179.07 89.408 90)
 			(effects
 				(font
@@ -21654,7 +21615,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-14_W7.62mm_Socket_LongPads"
+		(property "Footprint" "Package_DIP:DIP-14_W7.62mm"
 			(at 302.26 40.64 0)
 			(effects
 				(font
@@ -21682,46 +21643,46 @@
 			)
 		)
 		(pin "6"
-			(uuid "61e824a2-9ac0-4c56-bed9-8b20cde3d4e1")
+			(uuid "61e824a2-9ac0-4c56-bed9-8b20cde3d4e7")
 		)
 		(pin "7"
-			(uuid "3e59a13b-34e6-4624-9076-b5a6e41ad88f")
+			(uuid "3e59a13b-34e6-4624-9076-b5a6e41ad895")
 		)
 		(pin "11"
-			(uuid "285aec91-8a76-44fc-af14-34bbbd1289d3")
+			(uuid "285aec91-8a76-44fc-af14-34bbbd1289dc")
 		)
 		(pin "10"
-			(uuid "2acc9b5f-928e-494e-98d0-5f7751f1131b")
+			(uuid "2acc9b5f-928e-494e-98d0-5f7751f11324")
 		)
 		(pin "3"
-			(uuid "d6334eb2-5819-412b-abe0-c0aabcf95265")
+			(uuid "d6334eb2-5819-412b-abe0-c0aabcf95268")
 		)
 		(pin "5"
-			(uuid "79c8e05f-68ac-4b57-9f84-863db13b5261")
+			(uuid "79c8e05f-68ac-4b57-9f84-863db13b5267")
 		)
 		(pin "14"
-			(uuid "c2e3abfa-679e-4fa5-99db-1a09b29d8313")
+			(uuid "c2e3abfa-679e-4fa5-99db-1a09b29d831c")
 		)
 		(pin "13"
-			(uuid "cf065dc8-e652-47e1-87e1-960dc7df8ea7")
+			(uuid "cf065dc8-e652-47e1-87e1-960dc7df8eb0")
 		)
 		(pin "8"
-			(uuid "156fcd8c-8a57-4286-a652-a26bb38c4714")
+			(uuid "156fcd8c-8a57-4286-a652-a26bb38c471d")
 		)
 		(pin "4"
-			(uuid "4aedd39f-cae8-46c4-8d22-777191f6112e")
+			(uuid "4aedd39f-cae8-46c4-8d22-777191f61137")
 		)
 		(pin "9"
-			(uuid "dfd50b6c-1d60-4dda-bf07-e3594774d1f4")
+			(uuid "dfd50b6c-1d60-4dda-bf07-e3594774d1fd")
 		)
 		(pin "1"
-			(uuid "faa421d1-e356-4f4b-a806-44c08f0accec")
+			(uuid "faa421d1-e356-4f4b-a806-44c08f0accef")
 		)
 		(pin "2"
-			(uuid "c667fcdd-25f8-4930-9ad4-1013340469f3")
+			(uuid "c667fcdd-25f8-4930-9ad4-1013340469f6")
 		)
 		(pin "12"
-			(uuid "c94da62e-6907-42cc-ac95-6c108c7cdfbb")
+			(uuid "c94da62e-6907-42cc-ac95-6c108c7cdfc4")
 		)
 		(instances
 			(project "lunetta"
@@ -21758,7 +21719,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Potentiometer_THT:Potentiometer_Alps_RK09K_Single_Vertical"
+		(property "Footprint" "majestic:RK09K"
 			(at 44.45 87.63 0)
 			(effects
 				(font
@@ -21776,13 +21737,12 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Potentiometer"
-			(at 44.45 87.63 0)
+		(property "Description" "RATE 1"
+			(at 44.704 78.994 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -21828,7 +21788,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "majestic:Resistor 6.3x2.5"
 			(at 41.91 188.722 90)
 			(effects
 				(font
@@ -22030,7 +21990,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles"
+		(property "Footprint" "majestic:3.5mm jack pcb"
 			(at 347.98 40.64 0)
 			(effects
 				(font
@@ -22097,7 +22057,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-14_W7.62mm_Socket_LongPads"
+		(property "Footprint" "Package_DIP:DIP-14_W7.62mm"
 			(at 115.57 248.92 0)
 			(effects
 				(font
@@ -22125,46 +22085,46 @@
 			)
 		)
 		(pin "6"
-			(uuid "61e824a2-9ac0-4c56-bed9-8b20cde3d4e1")
+			(uuid "61e824a2-9ac0-4c56-bed9-8b20cde3d4e8")
 		)
 		(pin "7"
-			(uuid "3e59a13b-34e6-4624-9076-b5a6e41ad88f")
+			(uuid "3e59a13b-34e6-4624-9076-b5a6e41ad896")
 		)
 		(pin "11"
-			(uuid "285aec91-8a76-44fc-af14-34bbbd1289d3")
+			(uuid "285aec91-8a76-44fc-af14-34bbbd1289dd")
 		)
 		(pin "10"
-			(uuid "2acc9b5f-928e-494e-98d0-5f7751f1131b")
+			(uuid "2acc9b5f-928e-494e-98d0-5f7751f11325")
 		)
 		(pin "3"
-			(uuid "c0742f37-e1ca-4fac-8a24-4b4fcb6dcd56")
+			(uuid "c0742f37-e1ca-4fac-8a24-4b4fcb6dcd5c")
 		)
 		(pin "5"
-			(uuid "79c8e05f-68ac-4b57-9f84-863db13b5261")
+			(uuid "79c8e05f-68ac-4b57-9f84-863db13b5268")
 		)
 		(pin "14"
-			(uuid "c2e3abfa-679e-4fa5-99db-1a09b29d8313")
+			(uuid "c2e3abfa-679e-4fa5-99db-1a09b29d831d")
 		)
 		(pin "13"
-			(uuid "cf065dc8-e652-47e1-87e1-960dc7df8ea7")
+			(uuid "cf065dc8-e652-47e1-87e1-960dc7df8eb1")
 		)
 		(pin "8"
-			(uuid "156fcd8c-8a57-4286-a652-a26bb38c4714")
+			(uuid "156fcd8c-8a57-4286-a652-a26bb38c471e")
 		)
 		(pin "4"
-			(uuid "4aedd39f-cae8-46c4-8d22-777191f6112e")
+			(uuid "4aedd39f-cae8-46c4-8d22-777191f61138")
 		)
 		(pin "9"
-			(uuid "dfd50b6c-1d60-4dda-bf07-e3594774d1f4")
+			(uuid "dfd50b6c-1d60-4dda-bf07-e3594774d1fe")
 		)
 		(pin "1"
-			(uuid "79d2b49b-6fec-48ff-b45c-c131f96baef7")
+			(uuid "79d2b49b-6fec-48ff-b45c-c131f96baefd")
 		)
 		(pin "2"
-			(uuid "a36887ef-4f0d-4a33-ad13-d9cbeacf038b")
+			(uuid "a36887ef-4f0d-4a33-ad13-d9cbeacf0391")
 		)
 		(pin "12"
-			(uuid "c94da62e-6907-42cc-ac95-6c108c7cdfbb")
+			(uuid "c94da62e-6907-42cc-ac95-6c108c7cdfc5")
 		)
 		(instances
 			(project "lunetta"
@@ -22201,7 +22161,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "majestic:Resistor 6.3x2.5"
 			(at 88.9 97.028 90)
 			(effects
 				(font
@@ -22335,7 +22295,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-14_W7.62mm_Socket_LongPads"
+		(property "Footprint" "Package_DIP:DIP-14_W7.62mm"
 			(at 152.4 97.79 0)
 			(effects
 				(font
@@ -22363,46 +22323,46 @@
 			)
 		)
 		(pin "13"
-			(uuid "e188e674-affc-46dd-9c87-b7180b779340")
+			(uuid "e188e674-affc-46dd-9c87-b7180b779344")
 		)
 		(pin "7"
-			(uuid "96598659-8bdc-402a-882e-6b0136d438ce")
+			(uuid "96598659-8bdc-402a-882e-6b0136d438d2")
 		)
 		(pin "14"
-			(uuid "3120ad51-2204-4f8f-8402-cadc0062f5b0")
+			(uuid "3120ad51-2204-4f8f-8402-cadc0062f5b4")
 		)
 		(pin "11"
-			(uuid "113f2f24-388a-44f8-8f13-fa1d20cc835d")
+			(uuid "113f2f24-388a-44f8-8f13-fa1d20cc8361")
 		)
 		(pin "9"
-			(uuid "db3dff87-76eb-4965-9e43-1e36fb8dbb1d")
+			(uuid "db3dff87-76eb-4965-9e43-1e36fb8dbb21")
 		)
 		(pin "8"
-			(uuid "e57cf93f-9da4-4450-a95a-aba00df064eb")
+			(uuid "e57cf93f-9da4-4450-a95a-aba00df064ef")
 		)
 		(pin "6"
-			(uuid "532c5c06-ff50-4cef-935e-ddb6c1b0583f")
+			(uuid "532c5c06-ff50-4cef-935e-ddb6c1b05843")
 		)
 		(pin "5"
-			(uuid "b85e507c-f215-4188-b0ff-1f650636926b")
+			(uuid "b85e507c-f215-4188-b0ff-1f650636926f")
 		)
 		(pin "4"
-			(uuid "0e8573ee-6ae9-457d-b350-5b49bd8b1636")
+			(uuid "0e8573ee-6ae9-457d-b350-5b49bd8b163a")
 		)
 		(pin "3"
-			(uuid "0246643c-8504-4d71-9be2-5550eee50b7c")
+			(uuid "0246643c-8504-4d71-9be2-5550eee50b80")
 		)
 		(pin "2"
-			(uuid "e47bba14-7292-4051-8fb3-c54e12cdc94b")
+			(uuid "e47bba14-7292-4051-8fb3-c54e12cdc94f")
 		)
 		(pin "1"
-			(uuid "9a7c0d9d-74d7-4288-aa9c-bcfaa301108d")
+			(uuid "9a7c0d9d-74d7-4288-aa9c-bcfaa3011091")
 		)
 		(pin "12"
-			(uuid "67dee041-44e7-4c02-b248-7a882c3cad8b")
+			(uuid "67dee041-44e7-4c02-b248-7a882c3cad8f")
 		)
 		(pin "10"
-			(uuid "4b3a579c-55bc-4e26-86f9-67af5641973c")
+			(uuid "4b3a579c-55bc-4e26-86f9-67af56419740")
 		)
 		(instances
 			(project ""
@@ -22505,7 +22465,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-14_W7.62mm_Socket_LongPads"
+		(property "Footprint" "Package_DIP:DIP-14_W7.62mm"
 			(at 72.39 147.32 0)
 			(effects
 				(font
@@ -22533,46 +22493,46 @@
 			)
 		)
 		(pin "6"
-			(uuid "61e824a2-9ac0-4c56-bed9-8b20cde3d4e1")
+			(uuid "61e824a2-9ac0-4c56-bed9-8b20cde3d4e9")
 		)
 		(pin "7"
-			(uuid "3e59a13b-34e6-4624-9076-b5a6e41ad88f")
+			(uuid "3e59a13b-34e6-4624-9076-b5a6e41ad897")
 		)
 		(pin "11"
-			(uuid "285aec91-8a76-44fc-af14-34bbbd1289d3")
+			(uuid "285aec91-8a76-44fc-af14-34bbbd1289de")
 		)
 		(pin "10"
-			(uuid "2acc9b5f-928e-494e-98d0-5f7751f1131b")
+			(uuid "2acc9b5f-928e-494e-98d0-5f7751f11326")
 		)
 		(pin "3"
-			(uuid "c0742f37-e1ca-4fac-8a24-4b4fcb6dcd56")
+			(uuid "c0742f37-e1ca-4fac-8a24-4b4fcb6dcd5d")
 		)
 		(pin "5"
-			(uuid "79c8e05f-68ac-4b57-9f84-863db13b5261")
+			(uuid "79c8e05f-68ac-4b57-9f84-863db13b5269")
 		)
 		(pin "14"
-			(uuid "c2e3abfa-679e-4fa5-99db-1a09b29d8313")
+			(uuid "c2e3abfa-679e-4fa5-99db-1a09b29d831e")
 		)
 		(pin "13"
-			(uuid "cf065dc8-e652-47e1-87e1-960dc7df8ea7")
+			(uuid "cf065dc8-e652-47e1-87e1-960dc7df8eb2")
 		)
 		(pin "8"
-			(uuid "156fcd8c-8a57-4286-a652-a26bb38c4714")
+			(uuid "156fcd8c-8a57-4286-a652-a26bb38c471f")
 		)
 		(pin "4"
-			(uuid "4aedd39f-cae8-46c4-8d22-777191f6112e")
+			(uuid "4aedd39f-cae8-46c4-8d22-777191f61139")
 		)
 		(pin "9"
-			(uuid "dfd50b6c-1d60-4dda-bf07-e3594774d1f4")
+			(uuid "dfd50b6c-1d60-4dda-bf07-e3594774d1ff")
 		)
 		(pin "1"
-			(uuid "79d2b49b-6fec-48ff-b45c-c131f96baef7")
+			(uuid "79d2b49b-6fec-48ff-b45c-c131f96baefe")
 		)
 		(pin "2"
-			(uuid "a36887ef-4f0d-4a33-ad13-d9cbeacf038b")
+			(uuid "a36887ef-4f0d-4a33-ad13-d9cbeacf0392")
 		)
 		(pin "12"
-			(uuid "c94da62e-6907-42cc-ac95-6c108c7cdfbb")
+			(uuid "c94da62e-6907-42cc-ac95-6c108c7cdfc6")
 		)
 		(instances
 			(project "lunetta"
@@ -22609,7 +22569,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-14_W7.62mm_Socket_LongPads"
+		(property "Footprint" "Package_DIP:DIP-14_W7.62mm"
 			(at 91.44 43.18 0)
 			(effects
 				(font
@@ -22637,46 +22597,46 @@
 			)
 		)
 		(pin "6"
-			(uuid "f9daa410-ef6b-4d76-a037-ea9c7d62c65d")
+			(uuid "f9daa410-ef6b-4d76-a037-ea9c7d62c660")
 		)
 		(pin "7"
-			(uuid "f08fb1b3-ab83-449c-8b61-1b5d4f9d92ee")
+			(uuid "f08fb1b3-ab83-449c-8b61-1b5d4f9d92f1")
 		)
 		(pin "11"
-			(uuid "285aec91-8a76-44fc-af14-34bbbd1289d3")
+			(uuid "285aec91-8a76-44fc-af14-34bbbd1289df")
 		)
 		(pin "10"
-			(uuid "2acc9b5f-928e-494e-98d0-5f7751f1131b")
+			(uuid "2acc9b5f-928e-494e-98d0-5f7751f11327")
 		)
 		(pin "3"
-			(uuid "c0742f37-e1ca-4fac-8a24-4b4fcb6dcd56")
+			(uuid "c0742f37-e1ca-4fac-8a24-4b4fcb6dcd5e")
 		)
 		(pin "5"
-			(uuid "99758699-d882-4d48-ae18-7f591dc04c2f")
+			(uuid "99758699-d882-4d48-ae18-7f591dc04c32")
 		)
 		(pin "14"
-			(uuid "c2e3abfa-679e-4fa5-99db-1a09b29d8313")
+			(uuid "c2e3abfa-679e-4fa5-99db-1a09b29d831f")
 		)
 		(pin "13"
-			(uuid "cf065dc8-e652-47e1-87e1-960dc7df8ea7")
+			(uuid "cf065dc8-e652-47e1-87e1-960dc7df8eb3")
 		)
 		(pin "8"
-			(uuid "156fcd8c-8a57-4286-a652-a26bb38c4714")
+			(uuid "156fcd8c-8a57-4286-a652-a26bb38c4720")
 		)
 		(pin "4"
-			(uuid "4aedd39f-cae8-46c4-8d22-777191f6112e")
+			(uuid "4aedd39f-cae8-46c4-8d22-777191f6113a")
 		)
 		(pin "9"
-			(uuid "dfd50b6c-1d60-4dda-bf07-e3594774d1f4")
+			(uuid "dfd50b6c-1d60-4dda-bf07-e3594774d200")
 		)
 		(pin "1"
-			(uuid "79d2b49b-6fec-48ff-b45c-c131f96baef7")
+			(uuid "79d2b49b-6fec-48ff-b45c-c131f96baeff")
 		)
 		(pin "2"
-			(uuid "a36887ef-4f0d-4a33-ad13-d9cbeacf038b")
+			(uuid "a36887ef-4f0d-4a33-ad13-d9cbeacf0393")
 		)
 		(pin "12"
-			(uuid "c94da62e-6907-42cc-ac95-6c108c7cdfbb")
+			(uuid "c94da62e-6907-42cc-ac95-6c108c7cdfc7")
 		)
 		(instances
 			(project ""
@@ -22713,7 +22673,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "majestic:Resistor 6.3x2.5"
 			(at 52.07 89.408 90)
 			(effects
 				(font
@@ -22847,7 +22807,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "majestic:Resistor 6.3x2.5"
 			(at 279.4 61.468 90)
 			(effects
 				(font
@@ -22915,7 +22875,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "majestic:Resistor 6.3x2.5"
 			(at 156.21 89.408 90)
 			(effects
 				(font
@@ -22985,7 +22945,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+		(property "Footprint" "Capacitor_THT:C_Rect_L7.0mm_W2.5mm_P5.00mm"
 			(at 44.1452 50.8 0)
 			(effects
 				(font
@@ -23119,7 +23079,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-14_W7.62mm_Socket_LongPads"
+		(property "Footprint" "Package_DIP:DIP-14_W7.62mm"
 			(at 256.54 99.06 0)
 			(effects
 				(font
@@ -23147,46 +23107,46 @@
 			)
 		)
 		(pin "13"
-			(uuid "e188e674-affc-46dd-9c87-b7180b779340")
+			(uuid "e188e674-affc-46dd-9c87-b7180b779345")
 		)
 		(pin "7"
-			(uuid "96598659-8bdc-402a-882e-6b0136d438ce")
+			(uuid "96598659-8bdc-402a-882e-6b0136d438d3")
 		)
 		(pin "14"
-			(uuid "3120ad51-2204-4f8f-8402-cadc0062f5b0")
+			(uuid "3120ad51-2204-4f8f-8402-cadc0062f5b5")
 		)
 		(pin "11"
-			(uuid "113f2f24-388a-44f8-8f13-fa1d20cc835d")
+			(uuid "113f2f24-388a-44f8-8f13-fa1d20cc8362")
 		)
 		(pin "9"
-			(uuid "db3dff87-76eb-4965-9e43-1e36fb8dbb1d")
+			(uuid "db3dff87-76eb-4965-9e43-1e36fb8dbb22")
 		)
 		(pin "8"
-			(uuid "e57cf93f-9da4-4450-a95a-aba00df064eb")
+			(uuid "e57cf93f-9da4-4450-a95a-aba00df064f0")
 		)
 		(pin "6"
-			(uuid "532c5c06-ff50-4cef-935e-ddb6c1b0583f")
+			(uuid "532c5c06-ff50-4cef-935e-ddb6c1b05844")
 		)
 		(pin "5"
-			(uuid "b85e507c-f215-4188-b0ff-1f650636926b")
+			(uuid "b85e507c-f215-4188-b0ff-1f6506369270")
 		)
 		(pin "4"
-			(uuid "0e8573ee-6ae9-457d-b350-5b49bd8b1636")
+			(uuid "0e8573ee-6ae9-457d-b350-5b49bd8b163b")
 		)
 		(pin "3"
-			(uuid "0246643c-8504-4d71-9be2-5550eee50b7c")
+			(uuid "0246643c-8504-4d71-9be2-5550eee50b81")
 		)
 		(pin "2"
-			(uuid "e47bba14-7292-4051-8fb3-c54e12cdc94b")
+			(uuid "e47bba14-7292-4051-8fb3-c54e12cdc950")
 		)
 		(pin "1"
-			(uuid "9a7c0d9d-74d7-4288-aa9c-bcfaa301108d")
+			(uuid "9a7c0d9d-74d7-4288-aa9c-bcfaa3011092")
 		)
 		(pin "12"
-			(uuid "67dee041-44e7-4c02-b248-7a882c3cad8b")
+			(uuid "67dee041-44e7-4c02-b248-7a882c3cad90")
 		)
 		(pin "10"
-			(uuid "4b3a579c-55bc-4e26-86f9-67af5641973c")
+			(uuid "4b3a579c-55bc-4e26-86f9-67af56419741")
 		)
 		(instances
 			(project ""
@@ -23223,7 +23183,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-14_W7.62mm_Socket_LongPads"
+		(property "Footprint" "Package_DIP:DIP-14_W7.62mm"
 			(at 186.69 248.92 0)
 			(effects
 				(font
@@ -23251,46 +23211,46 @@
 			)
 		)
 		(pin "6"
-			(uuid "f9daa410-ef6b-4d76-a037-ea9c7d62c65d")
+			(uuid "f9daa410-ef6b-4d76-a037-ea9c7d62c661")
 		)
 		(pin "7"
-			(uuid "f08fb1b3-ab83-449c-8b61-1b5d4f9d92ee")
+			(uuid "f08fb1b3-ab83-449c-8b61-1b5d4f9d92f2")
 		)
 		(pin "11"
-			(uuid "285aec91-8a76-44fc-af14-34bbbd1289d3")
+			(uuid "285aec91-8a76-44fc-af14-34bbbd1289e0")
 		)
 		(pin "10"
-			(uuid "2acc9b5f-928e-494e-98d0-5f7751f1131b")
+			(uuid "2acc9b5f-928e-494e-98d0-5f7751f11328")
 		)
 		(pin "3"
-			(uuid "c0742f37-e1ca-4fac-8a24-4b4fcb6dcd56")
+			(uuid "c0742f37-e1ca-4fac-8a24-4b4fcb6dcd5f")
 		)
 		(pin "5"
-			(uuid "99758699-d882-4d48-ae18-7f591dc04c2f")
+			(uuid "99758699-d882-4d48-ae18-7f591dc04c33")
 		)
 		(pin "14"
-			(uuid "c2e3abfa-679e-4fa5-99db-1a09b29d8313")
+			(uuid "c2e3abfa-679e-4fa5-99db-1a09b29d8320")
 		)
 		(pin "13"
-			(uuid "cf065dc8-e652-47e1-87e1-960dc7df8ea7")
+			(uuid "cf065dc8-e652-47e1-87e1-960dc7df8eb4")
 		)
 		(pin "8"
-			(uuid "156fcd8c-8a57-4286-a652-a26bb38c4714")
+			(uuid "156fcd8c-8a57-4286-a652-a26bb38c4721")
 		)
 		(pin "4"
-			(uuid "4aedd39f-cae8-46c4-8d22-777191f6112e")
+			(uuid "4aedd39f-cae8-46c4-8d22-777191f6113b")
 		)
 		(pin "9"
-			(uuid "dfd50b6c-1d60-4dda-bf07-e3594774d1f4")
+			(uuid "dfd50b6c-1d60-4dda-bf07-e3594774d201")
 		)
 		(pin "1"
-			(uuid "79d2b49b-6fec-48ff-b45c-c131f96baef7")
+			(uuid "79d2b49b-6fec-48ff-b45c-c131f96baf00")
 		)
 		(pin "2"
-			(uuid "a36887ef-4f0d-4a33-ad13-d9cbeacf038b")
+			(uuid "a36887ef-4f0d-4a33-ad13-d9cbeacf0394")
 		)
 		(pin "12"
-			(uuid "c94da62e-6907-42cc-ac95-6c108c7cdfbb")
+			(uuid "c94da62e-6907-42cc-ac95-6c108c7cdfc8")
 		)
 		(instances
 			(project ""
@@ -23329,7 +23289,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+		(property "Footprint" "majestic:DO-35"
 			(at 367.03 153.67 0)
 			(effects
 				(font
@@ -23408,7 +23368,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SW_SPST"
+		(property "Value" "RANGE B"
 			(at 168.91 57.1499 90)
 			(effects
 				(font
@@ -23543,7 +23503,7 @@
 				)
 			)
 		)
-		(property "Value" "SW_SPDT_MSM"
+		(property "Value" "MOD B SOURCE"
 			(at 187.96 180.34 0)
 			(effects
 				(font
@@ -23624,7 +23584,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+		(property "Footprint" "Capacitor_THT:C_Rect_L7.0mm_W2.5mm_P5.00mm"
 			(at 251.1552 259.08 0)
 			(effects
 				(font
@@ -23760,7 +23720,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles"
+		(property "Footprint" "majestic:3.5mm jack pcb"
 			(at 245.11 40.64 0)
 			(effects
 				(font
@@ -24025,7 +23985,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "majestic:Resistor 6.3x2.5"
 			(at 191.77 140.462 90)
 			(effects
 				(font
@@ -24224,7 +24184,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "majestic:Resistor 6.3x2.5"
 			(at 363.22 103.378 90)
 			(effects
 				(font
@@ -24292,7 +24252,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "majestic:Resistor 6.3x2.5"
 			(at 200.66 41.402 90)
 			(effects
 				(font
@@ -24557,7 +24517,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "majestic:Resistor 6.3x2.5"
 			(at 272.288 198.12 90)
 			(effects
 				(font
@@ -24759,7 +24719,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles"
+		(property "Footprint" "majestic:3.5mm jack pcb"
 			(at 309.88 96.52 0)
 			(effects
 				(font
@@ -24829,7 +24789,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+		(property "Footprint" "majestic:DO-35"
 			(at 295.91 198.12 0)
 			(effects
 				(font
@@ -24981,7 +24941,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "majestic:Resistor 6.3x2.5"
 			(at 66.04 29.718 90)
 			(effects
 				(font
@@ -25051,7 +25011,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "majestic:Resistor 6.3x2.5"
 			(at 82.042 54.61 90)
 			(effects
 				(font
@@ -25119,7 +25079,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "majestic:Resistor 6.3x2.5"
 			(at 87.63 146.558 90)
 			(effects
 				(font
@@ -25186,7 +25146,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "majestic:Resistor 6.3x2.5"
 			(at 92.71 33.528 90)
 			(effects
 				(font
@@ -25253,7 +25213,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "majestic:Resistor 6.3x2.5"
 			(at 283.972 198.12 90)
 			(effects
 				(font
@@ -25323,7 +25283,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles"
+		(property "Footprint" "majestic:3.5mm jack pcb"
 			(at 205.74 95.25 0)
 			(effects
 				(font
@@ -25523,7 +25483,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "majestic:Resistor 6.3x2.5"
 			(at 77.47 41.402 90)
 			(effects
 				(font
@@ -25593,7 +25553,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+		(property "Footprint" "Capacitor_THT:C_Rect_L7.0mm_W2.5mm_P5.00mm"
 			(at 225.7552 251.46 0)
 			(effects
 				(font
@@ -25730,7 +25690,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+		(property "Footprint" "Capacitor_THT:C_Rect_L7.0mm_W2.5mm_P5.00mm"
 			(at 100.0252 256.54 0)
 			(effects
 				(font
@@ -25800,7 +25760,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+		(property "Footprint" "Capacitor_THT:C_Rect_L13.0mm_W4.0mm_P10.00mm_FKS3_FKP3_MKS4"
 			(at 100.0252 198.12 0)
 			(effects
 				(font
@@ -25868,7 +25828,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "majestic:Resistor 6.3x2.5"
 			(at 109.22 42.418 90)
 			(effects
 				(font
@@ -25935,7 +25895,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "majestic:Resistor 6.3x2.5"
 			(at 160.02 188.722 90)
 			(effects
 				(font
@@ -26002,7 +25962,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "majestic:Resistor 6.3x2.5"
 			(at 283.21 90.678 90)
 			(effects
 				(font
@@ -26138,7 +26098,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "majestic:Resistor 6.3x2.5"
 			(at 273.812 110.49 90)
 			(effects
 				(font
@@ -26340,7 +26300,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+		(property "Footprint" "Capacitor_THT:C_Rect_L7.0mm_W2.5mm_P5.00mm"
 			(at 200.3552 259.08 0)
 			(effects
 				(font
@@ -26474,7 +26434,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-14_W7.62mm_Socket_LongPads"
+		(property "Footprint" "Package_DIP:DIP-14_W7.62mm"
 			(at 163.83 153.67 0)
 			(effects
 				(font
@@ -26502,46 +26462,46 @@
 			)
 		)
 		(pin "6"
-			(uuid "61e824a2-9ac0-4c56-bed9-8b20cde3d4e1")
+			(uuid "61e824a2-9ac0-4c56-bed9-8b20cde3d4ea")
 		)
 		(pin "7"
-			(uuid "3e59a13b-34e6-4624-9076-b5a6e41ad88f")
+			(uuid "3e59a13b-34e6-4624-9076-b5a6e41ad898")
 		)
 		(pin "11"
-			(uuid "285aec91-8a76-44fc-af14-34bbbd1289d3")
+			(uuid "285aec91-8a76-44fc-af14-34bbbd1289e1")
 		)
 		(pin "10"
-			(uuid "2acc9b5f-928e-494e-98d0-5f7751f1131b")
+			(uuid "2acc9b5f-928e-494e-98d0-5f7751f11329")
 		)
 		(pin "3"
-			(uuid "d6334eb2-5819-412b-abe0-c0aabcf95265")
+			(uuid "d6334eb2-5819-412b-abe0-c0aabcf95269")
 		)
 		(pin "5"
-			(uuid "79c8e05f-68ac-4b57-9f84-863db13b5261")
+			(uuid "79c8e05f-68ac-4b57-9f84-863db13b526a")
 		)
 		(pin "14"
-			(uuid "c2e3abfa-679e-4fa5-99db-1a09b29d8313")
+			(uuid "c2e3abfa-679e-4fa5-99db-1a09b29d8321")
 		)
 		(pin "13"
-			(uuid "cf065dc8-e652-47e1-87e1-960dc7df8ea7")
+			(uuid "cf065dc8-e652-47e1-87e1-960dc7df8eb5")
 		)
 		(pin "8"
-			(uuid "156fcd8c-8a57-4286-a652-a26bb38c4714")
+			(uuid "156fcd8c-8a57-4286-a652-a26bb38c4722")
 		)
 		(pin "4"
-			(uuid "4aedd39f-cae8-46c4-8d22-777191f6112e")
+			(uuid "4aedd39f-cae8-46c4-8d22-777191f6113c")
 		)
 		(pin "9"
-			(uuid "dfd50b6c-1d60-4dda-bf07-e3594774d1f4")
+			(uuid "dfd50b6c-1d60-4dda-bf07-e3594774d202")
 		)
 		(pin "1"
-			(uuid "faa421d1-e356-4f4b-a806-44c08f0accec")
+			(uuid "faa421d1-e356-4f4b-a806-44c08f0accf0")
 		)
 		(pin "2"
-			(uuid "c667fcdd-25f8-4930-9ad4-1013340469f3")
+			(uuid "c667fcdd-25f8-4930-9ad4-1013340469f7")
 		)
 		(pin "12"
-			(uuid "c94da62e-6907-42cc-ac95-6c108c7cdfbb")
+			(uuid "c94da62e-6907-42cc-ac95-6c108c7cdfc9")
 		)
 		(instances
 			(project "lunetta"
@@ -26778,7 +26738,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:CP_Elec_6.3x4.5"
+		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm"
 			(at 69.5452 242.57 0)
 			(effects
 				(font
@@ -26914,7 +26874,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-14_W7.62mm_Socket_LongPads"
+		(property "Footprint" "Package_DIP:DIP-14_W7.62mm"
 			(at 147.32 251.46 0)
 			(effects
 				(font
@@ -26942,46 +26902,46 @@
 			)
 		)
 		(pin "13"
-			(uuid "e188e674-affc-46dd-9c87-b7180b779340")
+			(uuid "e188e674-affc-46dd-9c87-b7180b779346")
 		)
 		(pin "7"
-			(uuid "96598659-8bdc-402a-882e-6b0136d438ce")
+			(uuid "96598659-8bdc-402a-882e-6b0136d438d4")
 		)
 		(pin "14"
-			(uuid "3120ad51-2204-4f8f-8402-cadc0062f5b0")
+			(uuid "3120ad51-2204-4f8f-8402-cadc0062f5b6")
 		)
 		(pin "11"
-			(uuid "113f2f24-388a-44f8-8f13-fa1d20cc835d")
+			(uuid "113f2f24-388a-44f8-8f13-fa1d20cc8363")
 		)
 		(pin "9"
-			(uuid "db3dff87-76eb-4965-9e43-1e36fb8dbb1d")
+			(uuid "db3dff87-76eb-4965-9e43-1e36fb8dbb23")
 		)
 		(pin "8"
-			(uuid "e57cf93f-9da4-4450-a95a-aba00df064eb")
+			(uuid "e57cf93f-9da4-4450-a95a-aba00df064f1")
 		)
 		(pin "6"
-			(uuid "532c5c06-ff50-4cef-935e-ddb6c1b0583f")
+			(uuid "532c5c06-ff50-4cef-935e-ddb6c1b05845")
 		)
 		(pin "5"
-			(uuid "b85e507c-f215-4188-b0ff-1f650636926b")
+			(uuid "b85e507c-f215-4188-b0ff-1f6506369271")
 		)
 		(pin "4"
-			(uuid "0e8573ee-6ae9-457d-b350-5b49bd8b1636")
+			(uuid "0e8573ee-6ae9-457d-b350-5b49bd8b163c")
 		)
 		(pin "3"
-			(uuid "0246643c-8504-4d71-9be2-5550eee50b7c")
+			(uuid "0246643c-8504-4d71-9be2-5550eee50b82")
 		)
 		(pin "2"
-			(uuid "e47bba14-7292-4051-8fb3-c54e12cdc94b")
+			(uuid "e47bba14-7292-4051-8fb3-c54e12cdc951")
 		)
 		(pin "1"
-			(uuid "9a7c0d9d-74d7-4288-aa9c-bcfaa301108d")
+			(uuid "9a7c0d9d-74d7-4288-aa9c-bcfaa3011093")
 		)
 		(pin "12"
-			(uuid "67dee041-44e7-4c02-b248-7a882c3cad8b")
+			(uuid "67dee041-44e7-4c02-b248-7a882c3cad91")
 		)
 		(pin "10"
-			(uuid "4b3a579c-55bc-4e26-86f9-67af5641973c")
+			(uuid "4b3a579c-55bc-4e26-86f9-67af56419742")
 		)
 		(instances
 			(project ""
@@ -27018,7 +26978,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "majestic:Resistor 6.3x2.5"
 			(at 339.09 42.418 90)
 			(effects
 				(font
@@ -27071,24 +27031,24 @@
 		(dnp no)
 		(uuid "fc41de79-953d-450a-aaac-2bd3faaa9b12")
 		(property "Reference" "RV3"
-			(at 269.24 36.8301 0)
+			(at 263.398 34.544 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Value" "A100K"
-			(at 269.24 34.2901 0)
+			(at 263.398 37.084 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
-		(property "Footprint" "Potentiometer_THT:Potentiometer_Alps_RK09K_Single_Vertical"
+		(property "Footprint" "majestic:RK09K"
 			(at 271.78 35.56 0)
 			(effects
 				(font
@@ -27106,13 +27066,12 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Potentiometer"
-			(at 271.78 35.56 0)
+		(property "Description" "VOL A"
+			(at 266.192 32.004 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -27158,7 +27117,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "majestic:Resistor 6.3x2.5"
 			(at 69.088 83.82 90)
 			(effects
 				(font
@@ -27226,7 +27185,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Potentiometer_THT:Potentiometer_Alps_RK09K_Single_Vertical"
+		(property "Footprint" "majestic:RK09K"
 			(at 175.26 27.94 0)
 			(effects
 				(font
@@ -27244,13 +27203,12 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Potentiometer"
-			(at 175.26 27.94 0)
+		(property "Description" "FREQ B"
+			(at 175.006 19.304 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -27356,7 +27314,7 @@
 				)
 			)
 		)
-		(property "Value" "SW_SPST"
+		(property "Value" "FM B-A"
 			(at 33.02 186.69 0)
 			(effects
 				(font
